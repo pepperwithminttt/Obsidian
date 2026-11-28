@@ -393,3 +393,5 @@ Anak dapat dipulangkan bila:
 
 🧠 **Jembatan ingatan 10 langkah:** kelompokkan **3 bahaya awal** (gula, suhu, cairan), lanjutkan **2 koreksi** (elektrolit, infeksi), lalu **5 pemulihan** (mikronutrien, makan stabilisasi, tumbuh kejar, stimulasi, tindak lanjut).
 
+![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/179584347800057e1gj.png)
+
