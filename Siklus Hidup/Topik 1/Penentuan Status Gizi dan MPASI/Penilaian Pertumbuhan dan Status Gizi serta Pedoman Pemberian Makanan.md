@@ -304,7 +304,7 @@ MPASI dapat berupa makanan buatan sendiri atau komersial. MPASI harus mengandung
 
 ## Menilai Kecukupan Pemberian Makan
 
-Kenaikan berat badan adekuat menurut usia:
+Kenaikan berat badan adekuat menurut usia: #Ingat 
 
 |Masa waktu|Kenaikan BB per hari|Kenaikan BB per bulan|
 |---|--:|--:|
