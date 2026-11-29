@@ -370,8 +370,3 @@ Anak usia **>1 tahun**: kenaikan minimal **2 kg/tahun**.
 |Trimester 4|8–10 g|200–300 g|
 
 Anak usia **>1 tahun**: kenaikan BB minimal **2 kg/tahun**.
-
-### Cara Mengingat Tanda Lapar dan Kenyang 🧠
-
-- **Lapar = mencari makanan:** menghisap atau mengecap bibir, membuka mulut, tangan ke mulut, atau tubuh condong ke arah makanan.
-- **Kenyang = menolak atau berhenti:** memalingkan muka, menutup mulut, rewel atau menangis, atau tertidur.
