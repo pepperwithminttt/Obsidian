@@ -335,12 +335,43 @@ Anak usia **>1 tahun**: kenaikan minimal **2 kg/tahun**.
 9. Biarkan anak bereksperimen saat makan dan bebas memilih makanannya.
 
 # Rangkuman Hafalan ⭐
+### Pertumbuhan dan Status Gizi
 
-- **ASI eksklusif 6 bulan**, MPASI mulai usia **6 bulan**, ASI diteruskan hingga **2 tahun atau lebih**.
-- Usia **6–8 bulan:** 2–3 kali makan/hari, mulai 2–3 sendok makan, bertahap sampai ±125 ml.
-- Usia **9–11 bulan:** 3–4 kali makan/hari, sekitar ½ mangkuk.
-- Usia **12–23 bulan:** 3–4 kali makan/hari, ¾–1 mangkuk (175–250 ml).
-- **Status gizi utama: BB/TB atau BB/PB**, bukan BB/U dari KMS. KMS untuk memantau pertumbuhan.
-- Persentase BB ideal = **berat aktual ÷ berat ideal × 100%**.
-- Ingat empat syarat MPASI: **tepat waktu, adekuat, aman, dan diberikan dengan cara yang tepat**.
-- Tips menghafal tanda lapar: bayi “mencari makanan”—mulut menghisap/membuka, tangan ke mulut, tubuh mendekat. Tanda kenyang: “menolak atau berhenti”—memalingkan muka, menutup mulut, rewel, atau tertidur. 🧠
+- **Pantau pertumbuhan dengan memplot hasil pengukuran pada kurva pertumbuhan.** Hambatan pertumbuhan bisa terjadi sebelum status gizi menurun atau muncul tanda klinis. Jangan menunggu sampai anak bergejala.
+- Pada KMS, perhatikan **arah garis pertumbuhan**: garis mendatar atau menurun, serta BB yang naik tetapi menjauhi garis grafik, menunjukkan pertumbuhan tidak baik.
+- Status gizi dinilai terutama dengan **BB/TB atau BB/PB**. KMS digunakan untuk memantau pertumbuhan, bukan untuk menentukan status gizi.
+- **Catatan penting dari dokter:** untuk diagnosis overweight dan obesitas, pengukuran antropometri yang digunakan di seluruh Indonesia adalah **BB/TB**. Jika hasil BB/TB menunjukkan overweight atau obesitas, barulah beralih ke IMT/U. Jika hasil IMT/U dan BB/TB berbeda, **utamakan IMT/U** untuk menentukan diagnosis.
+- Rujukan kurva:
+    - BB/TB, BB/U, TB/U: usia **<5 tahun: WHO 2006**; usia **>5 tahun: CDC-NCHS 2000**.
+    - BMI/U untuk overweight dan obesitas: usia **<2 tahun: WHO 2006**; usia **>2 tahun: CDC-NCHS 2000**.
+
+### Angka Penting Status Gizi dan Kalori
+
+- Persentase BB ideal = **BB aktual ÷ BB ideal × 100%**.
+- Kriteria Waterlow untuk BB/TB: **>120% obesitas; >110–120% overweight; >90–110% normal; >80–90% malnutrisi ringan; >70–80% malnutrisi sedang; <70% malnutrisi berat**.
+- RDA: **0–1 tahun 110–120; 1–3 tahun 100; 4–6 tahun 90; 7–9 tahun 80 kkal/kg BB**.
+- _Catch-up growth_: **RDA sesuai usia tinggi aktual × berat ideal**. Usia tinggi aktual adalah usia pada persentil ke-50 tinggi yang sesuai dengan tinggi anak.
+
+### ASI dan MPASI
+
+- **ASI eksklusif sampai 6 bulan**, MPASI mulai usia **6 bulan**, dan ASI diteruskan sampai usia **2 tahun atau lebih**.
+- MPASI harus **tepat waktu, adekuat, aman, dan diberikan dengan cara yang tepat**.
+- Frekuensi makan: **6–8 bulan: 2–3 kali/hari; 9–23 bulan: 3–4 kali/hari**. Selingan dapat diberikan **1–2 kali**.
+- Energi MPASI: **6–8 bulan 200 kkal/hari; 9–11 bulan 300 kkal/hari; 12–23 bulan 550 kkal/hari**.
+- Naikkan tekstur bertahap: mulai makanan halus pada 6 bulan; usia 9–11 bulan makanan lebih kasar; sekitar 12 bulan mulai makanan keluarga.
+
+### Angka Kenaikan Berat Badan Adekuat #Ingat
+
+|Periode|Per hari|Per bulan|
+|---|--:|--:|
+|Trimester 1|25–30 g|750–900 g|
+|Trimester 2|20 g|600 g|
+|Trimester 3|15 g|450 g|
+|Trimester 4|8–10 g|200–300 g|
+
+Anak usia **>1 tahun**: kenaikan BB minimal **2 kg/tahun**.
+
+### Cara Mengingat Tanda Lapar dan Kenyang 🧠
+
+- **Lapar = mencari makanan:** menghisap atau mengecap bibir, membuka mulut, tangan ke mulut, atau tubuh condong ke arah makanan.
+- **Kenyang = menolak atau berhenti:** memalingkan muka, menutup mulut, rewel atau menangis, atau tertidur.
