@@ -3,14 +3,21 @@
 
 Anak yang sehat akan tumbuh dan berkembang dengan baik. Penilaian pertumbuhan dengan KMS memperhatikan **trend atau kecenderungan**, yaitu arah garis pertumbuhan.
 
+> [!NOTE]
+> KMS adalah **Kartu Menuju Sehat**. Kartu ini digunakan untuk memantau pertumbuhan anak, terutama dengan mencatat berat badan secara berkala dan melihat arah pertumbuhannya pada grafik.
+
+![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/1795967509000tamozy.png)
+
 - Garis pertumbuhan yang naik sejajar dengan garis pada grafik: pertumbuhan baik.
 - Garis mendatar atau menurun: pertumbuhan tidak baik.
 - Berat badan naik tetapi menjauhi garis pada grafik: pertumbuhan tidak baik.
 - Penilaian trend tidak memandang letak BB pada KMS dan tidak dapat digunakan untuk menentukan status gizi.
 
-Hambatan pertumbuhan dapat terjadi sebelum penurunan status gizi dan sebelum muncul tanda klinis gizi kurang atau gizi buruk. Anak dapat tetap aktif dan tidak terlihat sakit atau kurus. Hambatan pertumbuhan dapat terjadi pada semua status gizi.
+![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/179596768800032gb5g.png)
 
-## Menentukan Status Gizi
+**Hambatan pertumbuhan dapat terjadi sebelum penurunan status gizi dan sebelum muncul tanda klinis gizi kurang atau gizi buruk**. Anak dapat tetap aktif dan tidak terlihat sakit atau kurus. Hambatan pertumbuhan dapat terjadi pada semua status gizi. **Oleh karena itu, memantau pertumbuhan anak dengan membuat plot pada kurva pertumbuhan itu penting untuk mendeteksi dini hambatan pertumbuhan!** Jangan tunggu sampai anaknya bergejala!
+
+## Menentukan Status Gizi berdasarkan Kurva WHO dan CDC
 
 Status gizi ditentukan berdasarkan **berat badan menurut tinggi/panjang badan (BB/TB atau BB/PB)**, bukan BB menurut umur seperti pada KMS. KMS digunakan untuk pemantauan tumbuh kembang anak.
 
@@ -18,60 +25,157 @@ Standar rujukan:
 
 - WHO 2006: standar deviasi (SD/z-score).
 - CDC-NCHS 2000: persentil.
-- Rekomendasi IDAI untuk BB/TB, BB/U, TB/U: usia <5 tahun memakai WHO 2006; usia >5 tahun memakai CDC-NCHS 2000.
-- BMI/U untuk obesitas dan overweight: usia <2 tahun memakai WHO 2006; usia >2 tahun memakai CDC-NCHS 2000.
+- Rekomendasi IDAI
+	- BB/TB, BB/U, TB/U:
+		- Usia **<5 tahun** memakai **WHO 2006**
+		- Usia **>5 tahun** memakai **CDC-NCHS 2000**.
+	- BMI/U untuk overweight dan obesitas:
+		- Usia **<2 tahun** memakai **WHO 2006**
+		- Usia **>2 tahun** memakai **CDC-NCHS 2000**.
 
-## Membaca Indikator
+> [!NOTE] Catatan penting dari dokter untuk menentukan diagnosis overweight dan obesitas:
+> 
+> Pengukuran antropometri yang digunakan di  seluruh Indonesia untuk **mendiagnosis overweight dan obesitas adalah BB/TB**. Kalau hasil BB/TB adalah *overweight* atau obesitas baru kita beralih ke IMT/U. Kalau misal hasil IMT/U bilangnya *overweight* tpi BB/TB bilang obesitas, **kita utamakan IMT/U** jadi diagnosisnya *overweight*.
 
-| Z-score | BB/TB (status gizi) | BB/U | TB/U |
-|---|---|---|---|
-| > +3 SD | Obesitas | — | — |
-| > +2 SD | Berat badan lebih | Berat badan lebih | — |
-| > +1 SD | Risiko berat badan lebih | — | — |
-| Median | Normal | Normal | Normal |
-| < −2 SD | Gizi kurang | Berat badan kurang | Pendek |
-| < −3 SD | Gizi buruk | Berat badan sangat kurang | Sangat pendek |
+![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/1795968761000sd29g8.png)
 
-Interpretasi perlu melihat BB/TB, BB/U, dan TB/U bersama-sama. BB/TB rendah dengan BB/U rendah dapat menunjukkan anak sedang mengalami kekurangan asupan; BB/TB normal dengan BB/U dan TB/U rendah dapat menunjukkan anak saat ini tampak normal dengan riwayat malnutrisi.
+### Alat dan Teknik Penimbangan ⚖️
 
-## Persentase Berat Badan Ideal
+- Gunakan timbangan pegas atau elektronik; jangan gunakan timbangan kamar mandi.
+- Bayi dan balita ditimbang dalam posisi berbaring, dengan pakaian seminimal mungkin, dan tidak memegang benda.
+- Pastikan jarum berada di posisi nol sebelum mulai menimbang.
+- Baca hasil timbangan setelah jarum stabil.
+- Lakukan peneraan minimal 2 kali dalam 1 tahun.
 
-Berat badan ideal ditentukan dari tinggi aktual anak menggunakan grafik pertumbuhan. Persentase berat badan ideal:
+### Pengukuran Panjang dan Tinggi Badan 📏
 
-**Berat aktual ÷ berat ideal × 100%**
+- **Panjang badan:** diukur sambil berbaring menggunakan papan pengukur dengan _headpiece_ dan _footpiece_. Kepala diposisikan menempel pada _headpiece_, tubuh lurus, dan kaki diluruskan hingga telapak menyentuh _footpiece_.
+- **Tinggi badan:** diukur sambil berdiri tanpa alas kaki. Kepala tegak, tumit dan tubuh menempel pada permukaan tegak; posisi kepala sejajar dengan papan ukur.
 
-Klasifikasi status nutrisi (kriteria Waterlow, 1972):
+![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/1795968915000bzcx4v.png)
 
-- >120%: obesitas.
-- >110–120%: overweight/berat lebih.
-- >90–110%: normal.
-- >80–90%: malnutrisi ringan (gizi kurang).
-- >70–80%: malnutrisi sedang (gizi kurang).
-- <70%: malnutrisi berat/gizi buruk.
+![gh|444](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/1795968976000z4di1r.png)
+Pada gambar prosedur panjang badan di atas, anak tampak **satu kaki terbalut perban**. Kondisi itu dapat mengganggu posisi kaki saat pengukuran dan menjadi kemungkinan kesalahan prosedur.
 
-Klasifikasi tambahan pada materi:
+### Interpretasi BB/TB, BB/U, dan TB/U
 
-- **BB/U:** >120% berat badan lebih; 80–120% berat badan baik; 60–80% berat badan kurang; <60% berat badan sangat kurang.
-- **TB/U:** 90–110% perawakan normal; 70–<90% pendek; <70% sangat pendek.
+| Z-score | BB/TB (status gizi) | BB/U             | TB/U          |
+| ------- | ------------------- | ---------------- | ------------- |
+| > +3 SD | Obesitas            | —                | —             |
+| > +2 SD | BB lebih            | BB lebih         | —             |
+| > +1 SD | Risiko BB lebih     | —                | —             |
+| Median  | Normal              | Normal           | Normal        |
+| < −2 SD | Gizi kurang         | BB kurang        | Pendek        |
+| < −3 SD | Gizi buruk          | BB sangat kurang | Sangat pendek |
 
-## Kebutuhan Kalori dan Catch-Up Growth
+Interpretasi perlu melihat BB/TB, BB/U, dan TB/U bersama-sama:
 
-Metode menghitung kebutuhan energi meliputi kalorimetri indirek (paling akurat), rumus Harris-Benedict, WHO (REE), rumus Schofield (REE), dan RDA (metode simpel).
+| BB/TB  | BB/U   | TB/U   | Interpretasi                                          |
+| ------ | ------ | ------ | ----------------------------------------------------- |
+| Normal | Rendah | Rendah | Asupan saat ini normal, dengan **riwayat malnutrisi** |
+| Normal | Normal | Normal | Normal                                                |
+| Normal | Tinggi | Tinggi | Tinggi, dengan status gizi normal                     |
+| Rendah | Rendah | Tinggi | Saat ini kurang asupan **(++)**                       |
+| Rendah | Rendah | Normal | Saat ini kurang asupan **(+)**                        |
+| Rendah | Normal | Tinggi | Saat ini kurang asupan                                |
+| Tinggi | Tinggi | Rendah | Obesitas **(++)**                                     |
+| Tinggi | Normal | Rendah | Saat ini kelebihan asupan, dengan riwayat malnutrisi  |
+| Tinggi | Tinggi | Normal | Kelebihan asupan, tetapi belum tentu obesitas         |
 
-| Usia | RDA (kkal/kg BB) |
-|---|---:|
-| 4–6 tahun | 90 |
-| 7–9 tahun | 80 |
-| 10–12 tahun | Laki-laki 60–70; perempuan 50–60 |
-| 12–18 tahun | Laki-laki 50–60; perempuan 40–50 |
+## Menentukan Status Gizi berdasarkan Persentase Berat Badan Ideal
 
-Anak yang tumbuh di bawah normal akibat malnutrisi atau penyakit memerlukan tambahan kalori dan protein untuk mencapai percepatan pertumbuhan (**catch-up growth**).
+Persentase berat badan ideal adalah persentase berat aktual dibandingkan dengan berat ideal menurut tinggi aktual (Goldbloom, 1997).
+
+Cara menentukan berat badan ideal menggunakan grafik CDC (Olsen et al., 2003):
+
+1. Plot tinggi badan sesuai usia anak.
+2. Tarik garis horizontal sampai tinggi badan sesuai usia anak menyentuh persentil 50.
+3. Dari titik itu, tarik garis vertikal sampai menyentuh persentil 50 berat badan. Nilai tersebut adalah berat badan ideal.
+
+**Persentase berat badan ideal = berat aktual ÷ berat ideal × 100%**
+
+Berat badan ideal digunakan sebagai target pencapaian perbaikan nutrisi anak.
+
+### Klasifikasi Status Nutrisi BB/TB berdasarkan Persentase Berat Badan Ideal
+
+Kriteria Waterlow (1972):
+
+|Persentase BB ideal|Klasifikasi|
+|---|---|
+|>120%|Obesitas|
+|>110–120%|Overweight/berat lebih|
+|>90–110%|Normal|
+|>80–90%|Malnutrisi ringan (gizi kurang)|
+|>70–80%|Malnutrisi sedang (gizi kurang)|
+|<70%|Malnutrisi berat/gizi buruk|
+
+Contoh: berat aktual 18 kg dan berat ideal 23 kg → 18 ÷ 23 × 100% = **78%**, termasuk **malnutrisi sedang/gizi kurang**.
+
+### Klasifikasi BB/U dan TB/U berdasarkan Persentase Berat Badan Ideal
+
+**BB/U**
+
+- >120%: berat badan lebih.
+- 80–120%: berat badan baik.
+- 60–80%: berat badan kurang.
+- <60%: berat badan sangat kurang.
+
+**TB/U**
+
+- 90–110%: perawakan baik/normal.
+- 70–<90%: perawakan pendek.
+- <70%: perawakan sangat pendek.
+
+Contoh: 120 ÷ 135 × 100% = **88,9%**, termasuk **perawakan pendek**.
+
+### Kebutuhan Kalori
+
+Metode penentuan kebutuhan nutrisi meliputi kalorimetri indirek (metode paling akurat), rumus Harris-Benedict, WHO (REE), rumus Schofield (REE), dan RDA (metode simpel).
+
+|Usia|RDA (kkal/kg BB)|
+|---|--:|
+|0–1 tahun|110–120|
+|1–3 tahun|100|
+|4–6 tahun|90|
+|7–9 tahun|80|
+|10–12 tahun|Laki-laki 60–70; perempuan 50–60|
+|12–18 tahun|Laki-laki 50–60; perempuan 40–50|
+
+**Contoh perhitungan kalori:**
+
+Anak dengan BB aktual 18 kg, BB ideal 23 kg, dan usia tinggi (HA) 7 tahun:
+
+- Berdasarkan BB aktual: 18 × 60–70 = **1.080–1.260 kkal**.
+- Berdasarkan BB ideal untuk catch-up growth: 23 × 80 = **1.840 kkal**.
+
+### Catch-Up Growth
+
+Anak yang tumbuh di bawah normal akibat malnutrisi atau penyakit memerlukan tambahan kalori dan protein untuk mencapai percepatan pertumbuhan (_catch-up growth_).
 
 **Kkal = RDA (kkal/kg) sesuai usia tinggi aktual × berat ideal (kg)**
 
-Usia tinggi aktual adalah usia pada persentil ke-50 tinggi badan yang sesuai dengan tinggi anak. Berat ideal juga dicari sesuai tinggi aktual.
+- Usia tinggi aktual: usia yang sesuai dengan persentil ke-50 tinggi aktual.
+- Berat ideal: berat ideal sesuai tinggi aktual.
 
-# Pemberian Makan dan MPASI
+### Contoh Penilaian Status Nutrisi dan Kalori berdasarkan Persentase Berat Badan Ideal
+
+**Contoh A:** anak usia 2 tahun, BB 10 kg (<P3), TB 85 cm (=P25).
+
+- BB/U = 10 ÷ 12,6 = **79%**.
+- TB/U = 85 ÷ 87 = **97,5%**.
+- BB/TB = 10 ÷ 12,2 = **82%**, termasuk _undernourished_ atau gizi kurang.
+- Tinggi 85 cm setara usia tinggi sekitar **21 bulan**. RDA usia tersebut = **100 kkal/kg**.
+- Kebutuhan kalori = 12,2 × 100 = **1.220 kkal**.
+
+**Contoh B:** anak laki-laki usia 2 tahun, BB 10 kg (<P3), TB 85 cm (=P25). Perhitungan pada grafik menunjukkan usia tinggi sekitar 21 bulan dan berat ideal menurut tinggi tersebut 12,2 kg. Kebutuhan kalorinya: **12,2 × 100 = 1.220 kkal**.
+
+# Pedoman Pemberian Makan dan MPASI
+## Tujuan Pemberian Makan 🍽️
+
+- **Pemenuhan kebutuhan zat gizi** → menunjang tumbuh kembang dan aktivitas.
+- **Pendidikan** → membentuk keterampilan makan, selera, dan disiplin.
+- **Psikologis** → memberi kepuasan serta membangun interaksi antara orang tua dan anak.
+
 ## Periode Pemberian Makan
 
 Setiap bayi seharusnya mendapat ASI eksklusif selama 6 bulan pertama kehidupannya, termasuk inisiasi menyusu dini (IMD). Untuk memenuhi kebutuhan nutrisinya, bayi mendapat MPASI yang cukup dan aman. ASI diteruskan sampai usia 2 tahun atau lebih.
