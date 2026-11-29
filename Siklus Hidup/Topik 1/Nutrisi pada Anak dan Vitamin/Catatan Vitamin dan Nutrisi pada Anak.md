@@ -228,30 +228,72 @@ Vitamin A adalah nama generik semua derivat cincin beta-ionone. Bentuk terpentin
 | Keratomalasia             | Kornea melunak; mata selalu tertutup, fotofobia berat.                                |
 | Ulkus kornea              | Dapat berlanjut menjadi perforasi, panoftalmitis, lalu atrofi bulbi.                  |
 
-**Diagnosis:** anamnesis makanan, pemeriksaan fisik/gejala klinis, kadar vitamin A plasma (kurang konklusif), pemeriksaan PA kerokan epitel konjungtiva (diagnostik dini), pemeriksaan fundus oculi, dan uji adaptasi gelap.
+**Diagnosis:**
+- Anamnesis makanan.
+- pemeriksaan fisik/gejala klinis.
+- kadar vitamin A plasma (kurang konklusif).
+- Pemeriksaan PA kerokan epitel konjungtiva (diagnostik dini).
+- Pemeriksaan fundus oculi (pada xeroftalmia fundus dapat ditemukan bercak-bercak putih pada fundus).
+- Uji adaptasi gelap.
 
 **Klasifikasi xeroftalmia:**
-- Primer: X1A xerosis konjungtiva; X1B bintik Bitot + xerosis konjungtiva; X2 xerosis kornea; X3A ulserasi kornea; X3B keratomalasia.
-- Sekunder: XN *night blindness*; XF xeroftalmia fundus; XS jaringan parut kornea.
 
-**Pengobatan dosis tinggi vitamin A:**
-- Umur >1 tahun: hari 1 vitamin A **200.000 SI** larutan minyak per oral atau **100.000 SI** larutan yang dapat bercampur air intramuskular; hari 2 vitamin A **200.000 SI** larutan minyak per oral; sebelum pulang **200.000 SI** per oral.
+Gejala primer:
+- **X1A:** Xerosis konjungtiva.
+- **X1B:** Bintik Bitot dan xerosis konjungtiva.
+- **X2:** Xerosis kornea.
+- **X3A:** Ulserasi kornea.
+- **X3B:** Keratomalasia.
+
+Gejala sekunder:
+- **XN:** _Night blindness_.
+- **XF:** Xeroftalmia fundus.
+- **XS:** Jaringan parut kornea.
+
+![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/1795954286000xglpip.png)
+
+![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/17959543080002dbi3f.png)
+
+![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/1795954333000j9phou.png)
+
+![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/1795954391000kxiv2e.png)
+
+![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/1795954360000npfk8x.png)
+
+![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/1795954421000ynlo7f.png)
+
+![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/1795954470000ukoro3.png)
+
+**Pengobatan: Vitamin A dosis tinggi.**
+- Umur >1 tahun:
+	- Hari 1 vitamin A **200.000 SI** larutan minyak per oral atau **100.000 SI** larutan yang dapat bercampur air intramuskular.
+	- Hari 2 vitamin A **200.000 SI** larutan minyak per oral; sebelum pulang **200.000 SI** per oral.
 - Umur 6 bulan–1 tahun: setengah dosis di atas.
 - Umur <6 bulan: seperempat dosis di atas.
 - Berikan makanan kaya protein dan berantas infestasi *Ascaris*.
 
-Penggunaan dosis tinggi lainnya: PEM berat (satu kali pada hari pertama), program pencegahan massal (tiap 6 bulan, Februari dan Agustus), campak (satu kali), serta dapat dianjurkan pada diare dan infeksi saluran napas (belum ada kesepakatan). Program pencegahan ditujukan pada anak umur **6 bulan–5 tahun**, dosis **100.000 atau 200.000 SI** sesuai umur.
+Penggunaan vit. A dosis tinggi lainnya:
+- PEM berat (satu kali pada hari pertama).
+- Program pencegahan massal def. vit. A (tiap 6 bulan, Februari dan Agustus).
+- Campak (satu kali).
+- Dapat dianjurkan pada diare dan infeksi saluran napas (belum ada kesepakatan). 
+
+Program pencegahan def. vit. A:
+- Ditujukan pada anak umur **6 bulan–5 tahun**, dosis **100.000 atau 200.000 SI** sesuai umur.
+- Tiap 6 bulan (februari-agustus).
+- Bersama dengan vit. E sebagai antioksidan.
 
 **Hipervitaminosis A:**
 - Akut: setelah dosis tunggal **≥300.000 SI**; mual dan muntah, tekanan intrakranial meningkat, fontanel menonjol, edema papil, diplopia.
-- Kronik: **50.000 SI/hari selama beberapa minggu**; anoreksia, pruritus, iritabel, hematom subperiosteal, nyeri, pseudoparalisis, dan hiperostosis pada X-ray.
+- Kronik: **50.000 SI/hari selama beberapa minggu**; anoreksia, pruritus, iritabel, hematom subperiosteal, nyeri, pseudoparalisis, dan hiperostosis pada X-ray (DD: Caffey's Disease).
 
 ## Vitamin D
 
 Vitamin D adalah senyawa sterol dengan fungsi antirakhitis. Vitamin D2 = ergokalsiferol/viosterol; vitamin D3 = kolekalsiferol. Sumber: hati, minyak hati ikan, mentega dan susu yang difortifikasi vitamin D.
 
-- 7-dehidrokolesterol terdapat dalam jaringan lemak subkutan; iradiasi ultraviolet membentuk kolekalsiferol (D3).
+**Provitamin D**:
 - Ergosterol terdapat dalam fungi dan ragi; iradiasi ultraviolet membentuk ergokalsiferol (D2).
+- 7-dehidrokolesterol terdapat dalam jaringan lemak subkutan; iradiasi ultraviolet membentuk kolekalsiferol (D3).
 
 **Fungsi:** meningkatkan absorpsi Ca dan P di usus; meningkatkan uptake dan deposisi Ca dan P dalam tulang; mengatur keseimbangan Ca dan P darah serta kadar alkali fosfatase.
 
