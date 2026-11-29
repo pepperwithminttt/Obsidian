@@ -546,12 +546,12 @@ Bentuk susu sapi: susu sapi segar, susu bubuk *full-cream*, pasteurisasi/sterili
 # Rangkuman Hafalan
 
 - **VLA:** B kompleks + C; cadangan sedikit, keluar lewat urin. **VLL:** A, D, E, K; cadangan lebih banyak, keluar lewat tinja.
-- **4D pellagra:** dermatitis, diare, dementia, death.
+- **4D pellagra:** dermatitis, diare, dementia, death. Karena kekurangan B3 (niasin).
 - **Vitamin K:** faktor pembekuan **II, VII, IX, X**.
 - **Xeroftalmia:** X1A → X1B → X2 → X3A/X3B; ingat bintik Bitot pada X1B dan keratomalasia pada X3B.
 - **Rakhitis:** puncak usia **6 bulan–2 tahun**; vitamin D3 terapi **2.000–5.000 SI/hari selama 2–4 minggu**.
 - **Vitamin A dosis tinggi untuk xeroftalmia:** >1 tahun **200.000 SI** hari 1, hari 2, dan sebelum pulang; 6–12 bulan **½ dosis**; <6 bulan **¼ dosis**.
-- **Tetani hipokalsemia:** Ca **7,0–7,5 mg/dL**; kalsium laktat **10–12 g/hari selama 10 hari**.
+- **Tetani hipokalsemia:** Ca **7,0–7,5 mg/dL**; terapi kalsium laktat **10–12 g/hari selama 10 hari**.
 - Kebutuhan cairan Holliday–Segar: **100 mL/kg** untuk 10 kg pertama, tambah **50 mL/kg** untuk 10 kg berikutnya, lalu **20 mL/kg** di atas 20 kg.
 - Rasio protein terhadap kalori total: **10–15%**. Rasio ALE omega-6:omega-3 rata-rata **10:1**.
 - Pertambahan BB bayi tiap triwulan: **700–1.000 → 500–600 → 350–450 → 250–350 g/bulan**.
