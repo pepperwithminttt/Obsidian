@@ -182,9 +182,9 @@ Anak yang tumbuh di bawah normal akibat malnutrisi atau penyakit memerlukan tamb
 
 ### Rekomendasi WHO:
 
-Setiap bayi seharusnya mendapat ASI eksklusif selama 6 bulan pertama kehidupannya, termasuk inisiasi menyusu dini (IMD). Untuk memenuhi kebutuhan nutrisinya, bayi mendapat MPASI yang cukup dan aman. ASI diteruskan sampai usia 2 tahun atau lebih.
+Setiap bayi seharusnya mendapat **ASI eksklusif selama 6 bulan pertama** kehidupannya, termasuk inisiasi menyusu dini (IMD). Untuk memenuhi kebutuhan nutrisinya, bayi mendapat **MPASI yang cukup dan aman**. ASI diteruskan sampai usia **2 tahun** atau lebih.
 
-MPASI mulai diberikan saat kebutuhan zat nutrien tidak dapat dipenuhi ASI. Kesiapan saluran cerna, oromotor, dan psikologis menjadi pertimbangan.
+MPASI mulai diberikan saat kebutuhan zat nutrien tidak dapat dipenuhi ASI. Kesiapan saluran cerna (3-4 bulan), oromotor (4-6 bulan), dan psikologis (4-6 bulan) menjadi pertimbangan.
 
 MPASI harus:
 
@@ -193,9 +193,19 @@ MPASI harus:
 - **Aman:** higienis dalam persiapan, pemberian, dan penyimpanan.
 - **Diberikan dengan cara yang tepat:** mengikuti tanda lapar dan kenyang bayi, tekstur, jumlah, frekuensi, serta cara pemberiannya.
 
-## Tekstur, Frekuensi, dan Jumlah
+## Energi dari MPASI dan ASI Menurut Usia
 
-Tingkatkan konsistensi dan variasi makanan sesuai usia. Sejak 6 bulan bayi mampu makan makanan lumat/puree, makanan saring, dan makanan setengah padat. Pada usia 12 bulan, bayi telah dapat menerima makanan keluarga.
+|Usia|Energi dari ASI|Energi dari MPASI|Frekuensi makan|
+|---|--:|--:|--:|
+|6–8 bulan|413 kkal/hari|200 kkal/hari|2–3 kali/hari|
+|9–11 bulan|379 kkal/hari|300 kkal/hari|3–4 kali/hari|
+|12–23 bulan|346 kkal/hari|550 kkal/hari|3–4 kali/hari|
+
+Seiring bertambahnya usia, kebutuhan energi yang perlu dipenuhi dari MPASI meningkat, sementara kontribusi energi dari ASI menurun.
+
+## Tekstur, Frekuensi, dan Jumlah Makanan
+
+Tingkatkan konsistensi dan variasi makanan sesuai usia. Sejak 6 bulan bayi sudah mampu makan makanan lumat/puree, makanan saring, dan makanan setengah padat. Pada usia 12 bulan, bayi telah dapat menerima makanan keluarga.
 
 | Usia | Tekstur | Frekuensi | Jumlah dan selingan |
 |---|---|---|---|
@@ -205,22 +215,39 @@ Tingkatkan konsistensi dan variasi makanan sesuai usia. Sejak 6 bulan bayi mampu
 
 Finger food dapat diperkenalkan setelah usia 8 bulan. Anak yang tidak mendapat ASI diberi tambahan formula 1–2 gelas/hari dan 1–2 ekstra makanan/hari.
 
-## Panduan Menurut Usia
+### Contoh Jadwal Makan 🕒
+
+| Waktu | Pemberian                            |
+| ----- | ------------------------------------ |
+| 06.00 | ASI                                  |
+| 08.00 | Makan pagi                           |
+| 10.00 | Makanan selingan (buah atau biskuit) |
+| 12.00 | Makan siang                          |
+| 14.00 | ASI                                  |
+| 16.00 | Makanan selingan (buah atau biskuit) |
+| 18.00 | Makan malam                          |
+| 20.00 | ASI                                  |
+| 22.00 | ASI                                  |
+| 02.00 | ASI                                  |
+
+## Panduan Pemberian Makanan Bayi Menurut Usia
 
 **Bayi 0–6 bulan** 🍼
 
-- ASI eksklusif sampai dengan 6 bulan.
-- ASI on demand, minimal 8 kali/hari (tiap 3 jam).
+- **ASI eksklusif sampai dengan 6 bulan**.
+- ASI *on demand*, minimal 8 kali/hari (tiap 3 jam).
 - Berikan ASI jika bayi menunjukkan tanda lapar, seperti gelisah, menghisap jari, atau menggerakkan bibir.
 - Pastikan bayi menyusu hingga payudara kosong, lalu pindah ke payudara yang lain.
 - Tidak memberikan makanan atau minuman lain selain ASI.
 
 **Bayi 6–12 bulan** 🍲
 
-- ASI tetap diberikan on demand.
+- ASI tetap diberikan *on demand*.
 - Mulai MPASI dengan satu jenis makanan, bukan kombinasi. Evaluasi beberapa hari untuk melihat toleransi sebelum mencoba jenis lain.
+- **Bayi dikatakan sudah siap MPASI jika extrusion reflex berkurang, gag reflex mundur, dan mulai tertarik pada makanan.**
 - Usia 6–8 bulan: mulai 2–3 sendok bubur/tim saring, 2–3 kali/hari; tingkatkan bertahap. Selingan 1–2 kali.
 - Usia 9–11 bulan: nasi tim kasar dengan lauk dicincang atau diparut. Berikan sekitar ½ mangkuk, 3–4 kali/hari; selingan 1–2 kali sesuai keinginan bayi.
+- Lakukan *responsive feeding*.
 - Air minum selain ASI/susu boleh diberikan.
 
 **Anak usia 1–2 tahun** 🍚
@@ -233,7 +260,7 @@ Finger food dapat diperkenalkan setelah usia 8 bulan. Anak yang tidak mendapat A
 
 ## Responsive Feeding
 
-Ibu atau pengasuh merespons tanda lapar dan kenyang yang ditunjukkan balita. Ajak bicara dan lakukan kontak mata selama pemberian makan. Makan adalah proses belajar dan bentuk kasih sayang orang tua-anak. Beri kesempatan anak mencoba sendiri, merasakan, dan bereksperimen.
+Ibu atau pengasuh harus **merespons tanda lapar atau kenyang yang ditunjukkan balita**. Ajak bicara dan lakukan kontak mata selama pemberian makan. Makan adalah proses belajar dan bentuk kasih sayang orang tua-anak. Beri kesempatan anak mencoba sendiri, merasakan, dan bereksperimen.
 
 **Tanda lapar:**
 
@@ -249,7 +276,7 @@ Ibu atau pengasuh merespons tanda lapar dan kenyang yang ditunjukkan balita. Aja
 - Rewel atau menangis.
 - Tertidur.
 
-## Keamanan dan Sumber Makanan
+## Keamanan Makanan
 
 - Cuci tangan pengasuh dan bayi.
 - Cuci semua peralatan dan tempat makan.
@@ -257,10 +284,55 @@ Ibu atau pengasuh merespons tanda lapar dan kenyang yang ditunjukkan balita. Aja
 - Jangan mengunyah makanan terlebih dahulu.
 - Simpan makanan di tempat tertutup.
 
-MPASI dapat berupa makanan buatan sendiri atau komersial. Makronutrien meliputi karbohidrat sebagai sumber energi, protein sebagai zat pembangun, dan lemak yang diperlukan untuk mielinisasi. Vitamin dan mineral membantu metabolisme tubuh.
+## Sumber Makanan
 
-Contoh sumber karbohidrat: nasi, mi, kentang, roti, biskuit, makaroni, dan spageti. Sumber protein antara lain tempe, kacang-kacangan, ikan, dan hasil laut.
+MPASI dapat berupa makanan buatan sendiri atau komersial. MPASI harus mengandung:
+- Makronutrien:
+	- Karbohidrat sebagai sumber energi.
+	- Protein sebagai zat pembangun.
+	- Lemak yang diperlukan untuk mielinisasi. 
+- Mikronutrien:
+	- Vitamin dan mineral yang membantu metabolisme tubuh.
 
+### Contoh:
+
+- **Karbohidrat:** nasi, mi, kentang, roti, biskuit, makaroni, dan spageti.
+- **Protein:** daging, ikan, telur, tahu, tempe, dan kacang.
+- **Lemak:** susu, keju, yoghurt, kuning telur, mentega, minyak, dan santan.
+- **Vitamin dan mineral:** bayam, labu, brokoli, wortel, sawi, serta buah seperti pisang, pepaya, mangga, jeruk, apel, alpukat, melon, dan jambu.
+- Catatan: hati-hati dengan buah yang bulat dan berbiji.
+
+## Menilai Kecukupan Pemberian Makan
+
+Kenaikan berat badan adekuat menurut usia:
+
+|Masa waktu|Kenaikan BB per hari|Kenaikan BB per bulan|
+|---|--:|--:|
+|Trimester 1|25–30 g|750–900 g|
+|Trimester 2|20 g|600 g|
+|Trimester 3|15 g|450 g|
+|Trimester 4|8–10 g|200–300 g|
+
+Anak usia **>1 tahun**: kenaikan minimal **2 kg/tahun**.
+
+### Tips Membuat Suasana Makan Menyenangkan 🍽️
+
+- Gunakan peralatan makan dengan bentuk lucu, warna menarik, atau gambar tokoh kesukaan anak.
+- Sajikan makanan dengan bentuk dan warna yang bervariasi.
+- Tawarkan variasi rasa dan coba jenis makanan baru bersama makanan yang biasa dimakan.
+- Jangan gunakan makanan sebagai hadiah atau hukuman.
+
+### Tips Pemberian Makan Anak
+
+1. Anak cenderung memilih makanan sendiri sebagai bentuk kemandirian. Bersabarlah.
+2. Berikan makanan sehat yang bervariasi. Tawarkan bentuk, rasa, dan tekstur baru; beri waktu untuk beradaptasi.
+3. Orang tua bertugas memberikan atau menyiapkan makanan. Anak boleh memutuskan untuk mencoba atau tidak.
+4. Anak mungkin belum dapat merasakan lapar. Tawarkan makanan tiap **2–3 jam** dan jangan cemas jika anak tidak menghabiskannya.
+5. Selera makan anak dapat berubah dari hari ke hari.
+6. Saat tumbuh gigi, nafsu makan mungkin berkurang, tetapi biasanya kembali dalam beberapa hari.
+7. Saat makan, dudukkan anak di kursi makan dan jauhkan gangguan. Biasakan waktu makan sekitar **30 menit**.
+8. Setelah usia 1 tahun, pertumbuhan cenderung melambat sehingga nafsu makan dapat berkurang.
+9. Biarkan anak bereksperimen saat makan dan bebas memilih makanannya.
 # Rangkuman Hafalan ⭐
 
 - **ASI eksklusif 6 bulan**, MPASI mulai usia **6 bulan**, ASI diteruskan hingga **2 tahun atau lebih**.
