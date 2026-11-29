@@ -63,67 +63,133 @@ Gejala dapat mengenai sistem saraf, kardiovaskular, dan saluran cerna.
 - **Beri-beri basah:** gangguan kardiovaskular/payah jantung.
 - **Beri-beri kering:** gangguan sistem saraf pusat dan polineuritis.
 - Beri-beri infantil sekarang jarang; dapat terjadi pada bayi dari ibu hamil atau menyusui dengan defisiensi B1 berat.
-- Terapi: vitamin B1 per oral **5–20 mg/hari**; pemberian intramuskular/intravena pada penyakit jantung; berikan vitamin B kompleks lainnya.
+
+Terapi: vitamin B1 per oral **5–20 mg/hari**; pemberian intramuskular/intravena pada penyakit jantung; berikan vitamin B kompleks lainnya.
 
 ### Defisiensi Vitamin B2: Ariboflavinosis
 
-Vitamin B2 adalah bagian sistem enzim flavoprotein dan membentuk koenzim FAD serta FMN. Sumber: susu, hati, telur, sayuran hijau.
+Vitamin B2 adalah bagian sistem enzim flavoprotein dan membentuk koenzim FAD serta FMN. Sumbernya dari susu, hati, telur, dan sayuran hijau.
 
-Defisiensi sering terjadi bersama kekurangan vitamin B kompleks lain, sering menyertai kwashiorkor, dan merupakan defisiensi B kompleks yang paling sering. Dapat timbul pada lingkungan institusional seperti asrama atau panti asuhan.
+Defisiensi sering terjadi bersama kekurangan vitamin B kompleks lain, **sering menyertai kwashiorkor**, dan merupakan **defisiensi B kompleks yang paling sering**. Dapat timbul pada lingkungan institusional seperti asrama atau panti asuhan.
 
-**Gejala kulit dan mukosa, terutama di peralihan mukokutaneus:**
+**Gejala berupa lesi pada kulit dan mukosa, terutama di peralihan mukokutaneus:**
 - Mata: fotofobia, lakrimasi, gangguan penglihatan, vaskularisasi kornea bertambah, blefaritis angularis, konjungtivitis, keratitis interstisial.
-- Bibir: *cheilosis angularis* (stomatitis angularis/perléche), bibir merah bata, fisura sudut mulut dan krusta.
-- Lidah: glositis, lidah merah bata/magenta, atrofi papil pengecap.
-- Dermatitis regio perianogenital; skrotum merah kehitaman/deskuamasi, vulva merah bata.
-- Dermatitis seboroik pada lipatan nasolabial, alae nasi, dan kelopak mata.
-- Terapi: vitamin B2 per oral **3–10 mg/hari** dan vitamin B kompleks lainnya.
+- Bibir: *cheilosis angularis* (stomatitis angularis/perléche) → bibir merah bata, fisura sudut mulut dan krusta.
+- Lidah: glositis → lidah merah bata/magenta, atrofi papil pengecap.
+- Kulit: dermatitis regio perianogenital → skrotum merah kehitaman/deskuamasi, vulva merah bata.
+- Kulit wajah: dermatitis seboroik pada lipatan nasolabial, alae nasi, dan kelopak mata.
 
-### Defisiensi Niasin: Pellagra
+Terapi: vitamin B2 per oral **3–10 mg/hari** dan vitamin B kompleks lainnya.
 
-Niasin merupakan bagian koenzim I (NAD) dan koenzim II (NADP). Triptofan adalah provitamin/prekursor niasin. Sumber niasin: daging, hati, ikan, ragi, kacang-kacangan. Sumber triptofan: telur, susu, makanan kaya protein.
+### Defisiensi Vitamin B3 (Niasin): Pellagra
 
-**Gejala 4D: Dermatitis, Diare, Dementia, Death.**
+Niasin merupakan bagian koenzim I (NAD) dan koenzim II (NADP). Provitamin/prekursor niasin adalah **triptofan**. Sumber niasin: daging, hati, ikan, ragi, kacang-kacangan. Sumber triptofan: telur, susu, makanan kaya protein.
 
-- **Dermatitis:** kulit fotosensitif seperti *sunburn*. Dapat tampak *pellagrous glove* pada lengan, *pellagrous boot* pada tungkai, dan *Casal's necklace* pada leher. Lesi dapat berupa eritema simetris berbatas tegas, merah tua dan kering; atau vesikel, bula, supurasi di bawah skuama dan krusta.
+Gejala Defisiensi Niasin: **Gejala 4D (Dermatitis, Diare, Dementia, Death).** #Ingat
+
+- **Dermatitis:** kulit fotosensitif seperti *sunburn*. Dapat tampak *pellagrous glove* pada lengan, *pellagrous boot* pada tungkai, dan *Casal's necklace* pada leher. Lesi dapat berupa eritema simetris berbatas tegas, merah tua dan kering (tipe kering); atau vesikel, bula, supurasi di bawah skuama dan krusta (tipe basah).
 - **Diare:** glositis, stomatitis, muntah, diare; lidah merah (*scarlet and raw tongue*), mula-mula ujung dan tepi lateral lalu seluruh lidah, bengkak dan ulserasi.
 - **Dementia:** depresi, disorientasi, insomnia, delirium.
-- Terapi: niasin oral pada anak <5 tahun **50 mg/hari**, vitamin B kompleks lain, cegah paparan sinar matahari.
+- **Death.**
 
-### Vitamin B6: Piridoksin
+![gh|423](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/1795951704000ec5ktz.png)
 
-Vitamin B6 merupakan koenzim dalam metabolisme untuk produksi energi, metabolisme asam lemak esensial (ALE), metabolisme asam amino, aktivitas saraf, serta produksi heme dan hemoglobin. Sumber: susu, daging, telur, kacang-kacangan, serealia; juga disintesis flora usus.
+Terapi: niasin oral pada anak <5 tahun **50 mg/hari**, vitamin B kompleks lain, cegah paparan sinar matahari.
 
-**Predisposisi defisiensi:** ibu hamil dengan emesis gravidarum yang mendapat dosis B6 tinggi (ketergantungan B6), dan pemakaian INH jangka panjang karena INH merupakan antagonis B6.
+### Defisiensi Vitamin B6 (Piridoksin)
 
-Gejala: konvulsi pada bayi, neuritis perifer, kelainan kulit dan mukosa (cheilosis, glositis, dermatitis seboroik), anemia mikrositik hipokromik; kadang anemia megaloblastik akibat defisiensi enzim herediter, biasanya disertai retardasi mental.
+Vitamin B6 merupakan koenzim dalam metabolisme untuk:
+- Produksi energi
+- Metabolisme asam lemak esensial (ALE)
+- Metabolisme asam amino
+- Aktivitas saraf
+- Produksi heme dan hemoglobin.
 
-Terapi: B6 per oral **1–100 mg/hari**; B6 intramuskular **100 mg** pada konvulsi bayi; vitamin B kompleks.
+Sumber vitamin B6 bisa dari susu, daging, telur, kacang-kacangan, serealia, dan biosintesis flora usus.
 
-### Vitamin B12 dan Folat
+**Faktor predisposisi defisiensi vitamin B6:**
+
+- Ibu hamil dengan emesis gravidarum yang mendapat vitamin B6 dosis tinggi → _vitamin B6 dependency_.
+- Pemakaian INH jangka panjang. INH merupakan antagonis vitamin B6.
+
+**Gejala:**
+
+- Konvulsi pada bayi (pada ibu hamil dengan B6 dosis tinggi).
+- Neuritis perifer (terapi TBC dengan INH tanpa suplementasi vitamin B6).
+- Kelainan kulit dan mukosa:
+    - _Cheilosis_
+    - Glositis
+    - Dermatitis seboroik
+- Anemia:
+    - Anemia mikrositik hipokromik.
+    - Kadang anemia megaloblastik karena defisiensi enzim herediter, biasanya disertai retardasi mental.
+
+**Terapi:**
+
+- Vitamin B6 per oral: **1–100 mg/hari**.
+- Vitamin B6 IM: **100 mg** untuk konvulsi pada bayi.
+- Vitamin B kompleks.
+
+### Defisiensi Vitamin B12 dan Folat
 
 Keduanya penting untuk pematangan sel darah merah.
 
-- Defisiensi B12: kelainan lidah, anemia makrositik dan megaloblastik, gejala saraf.
+- Defisiensi B12: kelainan lidah, **anemia makrositik dan megaloblastik**, gejala saraf.
 - Defisiensi folat: gangguan gastrointestinal (diare kronis), anemia makrositik dan megaloblastik, kadang gejala saraf.
 
-### Vitamin C
+## Vitamin C
+### Defisiensi Vitamin C
 
-Defisiensi vitamin C pada anak disebut **Morbus Barlow** atau **skorbut infantil**. Dapat terjadi pada semua umur, dengan puncak insidens **6 bulan–2 tahun**.
+Defisiensi vitamin C pada anak disebut **Morbus Barlow** (penyakit Barlow) atau **skorbut infantil** (*infantile scurvy*). Defisiensi vitamin C dapat terjadi pada setiap umur, dengan puncak pada usia 6 bulan–2 tahun.
 
-**Gejala:** nyeri umum progresif, rewel, pseudoparalisis, posisi frog-leg, perdarahan subperiosteal ujung femur, gingivitis skorbutika (gusi bengkak keunguan, perdarahan submukosa kecil dan mudah berdarah), tasbeh skorbutika, serta perdarahan lain seperti purpura, hematemesis, melena, hemoptisis, perdarahan retroorbital dan intrakranial.
+**Gejala-gejala:**
 
-Dapat terjadi anemia ringan, umumnya mikrositik hipokromik akibat gangguan utilisasi besi, serta gangguan metabolisme folat. Hiperkeratosis folikularis dapat berhubungan dengan defisiensi vitamin C, A, E, B kompleks, atau asam amino esensial.
+- Nyeri umum progresif.
+- Rewel, pseudoparalisis, dan posisi _frog-leg_.
+- Perdarahan subperiosteal pada ujung os femur.
+- Gingivitis skorbutika: gusi bengkak dan berwarna keunguan, terdapat perdarahan kecil submukosa, serta mudah berdarah.
+- Tasbeh skorbutika.
+- Perdarahan lain: purpura, hematemesis, melena, hemoptisis, perdarahan retroorbital, dan perdarahan intrakranial.
+- Anemia ringan:
+    - Anemia mikrositik hipokromik akibat gangguan utilisasi Fe.
+    - Gangguan metabolisme folat.
+- Hiperkeratosis folikularis. Diagnosis bandingnya meliputi defisiensi vitamin C (HF tipe 2), A (HF tipe 1), ALE (HF tipe 1), B kompleks, dan asam amino esensial.
 
-**Radiologi:** atrofi tulang panjang, *ground-glass appearance*, *white line* pada epifisis, rarefaksi metafisis, gambaran tulang berbentuk gada akibat osifikasi perdarahan subperiosteal.
+**Pemeriksaan radiologi:**
 
-**Diagnosis:** anamnesis kurang sari buah/buah-buahan, pemeriksaan fisik khas, radiologi, laboratorium (kadar vitamin C leukosit, *surcharge test*, Rumple-Leede positif), dan uji *ex juvantibus*.
+- Atrofi tulang panjang.
+- _Ground-glass appearance_ dan _White line of Frankel_ pada epifisis. #Ingat
+- Rarefaksi metafisis.
+- Gambaran **tulang berbentuk gada** akibat osifikasi perdarahan subperiosteal.
 
-**Terapi:** vitamin C per oral **100–200 mg/hari**, buah-buahan dan sayuran segar. Hipervitaminosis C tidak ditemukan; dosis tinggi dapat menyebabkan distres gastrointestinal dan kadang batu urat/oksalat di vesika urinaria.
+![gh|474](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/179595277800085utbc.png)
+
+**Diagnosis:**
+
+1. Anamnesis: kurang sari buah dan buah-buahan.
+2. Pemeriksaan fisik dengan gejala khas.
+3. Pemeriksaan radiologi.
+4. Pemeriksaan laboratorium:
+    - Kadar vitamin C leukosit.
+    - _Surcharge test_.
+    - Rumple-Leede (+).
+5. Uji _ex juvantibus_.
+
+**Terapi:**
+
+- Vitamin C per oral **100–200 mg/hari**.
+- Buah-buahan dan sayuran segar.
+
+### Hipervitaminosis C
+
+Hipervitaminosis C tidak ditemukan. Dosis tinggi dapat menimbulkan:
+
+- Distres gastrointestinal.
+- Kadang-kadang batu urat atau batu oksalat dalam vesika urinaria.
 
 ## Vitamin A
 
-Vitamin A adalah nama generik semua derivat cincin beta-ionone. Bentuk penting: retinol (vitamin A1) dan dehidroretinol (vitamin A2).
+Vitamin A adalah nama generik semua derivat cincin beta-ionone. Bentuk terpentingnya adalah retinol (vitamin A1) dan dehidroretinol (vitamin A2).
 
 - Sumber vitamin A1: telur, hati, minyak hati ikan laut.
 - Sumber vitamin A2: minyak hati ikan air tawar.
@@ -138,18 +204,29 @@ Vitamin A adalah nama generik semua derivat cincin beta-ionone. Bentuk penting: 
 - Ekskresi melalui hati dan ginjal.
 
 ### Defisiensi Vitamin A
+#### 1. Gejala Bukan pada Mata
 
-**Gejala bukan pada mata:** gangguan pertumbuhan; atrofi epitel mukosa dan proliferasi sel basal; xerostomia; mudah terkena infeksi saluran napas, cerna, dan kemih; keratinisasi dan pigmentasi epitel kulit; hiperkeratosis folikularis (*toad skin*); furunkulosis; ubun-ubun besar menonjol; anemia dan resistensi tubuh menurun.
+1. **Gangguan pertumbuhan.**
+2. **Kelainan mukosa:**
+    - Atrofi epitel mukosa dan proliferasi sel basal.
+    - Xerostomia (mulut kering).
+    - Mudah terkena infeksi saluran napas, saluran cerna, dan saluran kemih.
+3. **Kelainan kulit:**
+    - Keratinisasi dan pigmentasi epitel kulit.
+    - Hiperkeratosis folikularis (_toad skin_).
+    - Mudah terkena infeksi, seperti furunkulosis.
+4. **Ubun-ubun besar menonjol.**
+5. **Lain-lain:** anemia dan resistensi tubuh menurun.
 
-**Gejala mata: xeroftalmia**
+#### 2. Gejala Mata: **Xeroftalmia**
 
-| Tahap | Tanda utama |
-|---|---|
-| Gejala awal / rabun senja | Hemeralopi/nyctalopi fungsional; adaptasi gelap lambat. |
-| Xerosis konjungtiva | Konjungtiva palpebra dan bulbi kering; bintik Bitot bersifat patognomonik. |
-| Xerosis kornea | Kornea kering; fotofobia fungsional. |
-| Keratomalasia | Kornea melunak; mata selalu tertutup, fotofobia berat. |
-| Ulkus kornea | Dapat berlanjut menjadi perforasi, panoftalmitis, lalu atrofi bulbi. |
+| Tahap                     | Tanda utama                                                                           |
+| ------------------------- | ------------------------------------------------------------------------------------- |
+| Gejala awal / rabun senja | Hemeralopi/nyctalopi fungsional; adaptasi gelap lambat.                               |
+| Xerosis konjungtiva       | Konjungtiva palpebra dan bulbi kering; tanda patognomoniknya adalah **Bitot's spot**. |
+| Xerosis kornea            | Kornea kering; timbul fotofobia fungsional.                                           |
+| Keratomalasia             | Kornea melunak; mata selalu tertutup, fotofobia berat.                                |
+| Ulkus kornea              | Dapat berlanjut menjadi perforasi, panoftalmitis, lalu atrofi bulbi.                  |
 
 **Diagnosis:** anamnesis makanan, pemeriksaan fisik/gejala klinis, kadar vitamin A plasma (kurang konklusif), pemeriksaan PA kerokan epitel konjungtiva (diagnostik dini), pemeriksaan fundus oculi, dan uji adaptasi gelap.
 
