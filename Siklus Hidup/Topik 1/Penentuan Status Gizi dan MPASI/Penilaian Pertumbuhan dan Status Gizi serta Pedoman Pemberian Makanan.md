@@ -178,6 +178,10 @@ Anak yang tumbuh di bawah normal akibat malnutrisi atau penyakit memerlukan tamb
 
 ## Periode Pemberian Makan
 
+![gh|398](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/17959705070004f64bf.png)
+
+### Rekomendasi WHO:
+
 Setiap bayi seharusnya mendapat ASI eksklusif selama 6 bulan pertama kehidupannya, termasuk inisiasi menyusu dini (IMD). Untuk memenuhi kebutuhan nutrisinya, bayi mendapat MPASI yang cukup dan aman. ASI diteruskan sampai usia 2 tahun atau lebih.
 
 MPASI mulai diberikan saat kebutuhan zat nutrien tidak dapat dipenuhi ASI. Kesiapan saluran cerna, oromotor, dan psikologis menjadi pertimbangan.
