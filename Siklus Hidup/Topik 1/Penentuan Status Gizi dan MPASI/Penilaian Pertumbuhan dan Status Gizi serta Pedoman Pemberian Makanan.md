@@ -315,14 +315,14 @@ Kenaikan berat badan adekuat menurut usia: #Ingat
 
 Anak usia **>1 tahun**: kenaikan minimal **2 kg/tahun**.
 
-### Tips Membuat Suasana Makan Menyenangkan 🍽️
+## Tips Membuat Suasana Makan Menyenangkan 🍽️
 
 - Gunakan peralatan makan dengan bentuk lucu, warna menarik, atau gambar tokoh kesukaan anak.
 - Sajikan makanan dengan bentuk dan warna yang bervariasi.
 - Tawarkan variasi rasa dan coba jenis makanan baru bersama makanan yang biasa dimakan.
 - Jangan gunakan makanan sebagai hadiah atau hukuman.
 
-### Tips Pemberian Makan Anak
+## Tips Pemberian Makan Anak
 
 1. Anak cenderung memilih makanan sendiri sebagai bentuk kemandirian. Bersabarlah.
 2. Berikan makanan sehat yang bervariasi. Tawarkan bentuk, rasa, dan tekstur baru; beri waktu untuk beradaptasi.
@@ -333,6 +333,7 @@ Anak usia **>1 tahun**: kenaikan minimal **2 kg/tahun**.
 7. Saat makan, dudukkan anak di kursi makan dan jauhkan gangguan. Biasakan waktu makan sekitar **30 menit**.
 8. Setelah usia 1 tahun, pertumbuhan cenderung melambat sehingga nafsu makan dapat berkurang.
 9. Biarkan anak bereksperimen saat makan dan bebas memilih makanannya.
+
 # Rangkuman Hafalan ⭐
 
 - **ASI eksklusif 6 bulan**, MPASI mulai usia **6 bulan**, ASI diteruskan hingga **2 tahun atau lebih**.
