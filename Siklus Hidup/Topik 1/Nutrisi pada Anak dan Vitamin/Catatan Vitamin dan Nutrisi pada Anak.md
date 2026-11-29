@@ -297,42 +297,39 @@ Vitamin D adalah senyawa sterol dengan fungsi antirakhitis. Vitamin D2 = ergokal
 
 **Fungsi:** meningkatkan absorpsi Ca dan P di usus; meningkatkan uptake dan deposisi Ca dan P dalam tulang; mengatur keseimbangan Ca dan P darah serta kadar alkali fosfatase.
 
-Defisiensi vitamin D **pada anak** dapat menyebabkan **rakhitis, tetani infantil, dan gangguan pertumbuhan**. **Pada dewasa**, defisiensi vitamin D dapat menyebabkan **osteomalasia**.
-
 ### Rakhitis
+
+Defisiensi vitamin D dapat menyebabkan rakhitis, tetani infantil, dan gangguan pertumbuhan. Osteomalasia terjadi pada orang dewasa.
 
 - Puncak umur **6 bulan–2 tahun**; jarang <2 bulan (kecuali bayi prematur) dan jarang >3 tahun (*rakhitis tarda*).
 - Penyebab: intake vitamin D/Ca/P kurang (primer), malabsorpsi lemak (sekunder), kurang paparan ultraviolet, penyakit ginjal difus dan berat.
 - Predisposisi: pertumbuhan cepat (prematur, gemelli, remaja), infeksi, sindrom malabsorpsi, gangguan metabolisme vitamin D akibat penyakit ginjal/hati.
 
-**Gejala dini:** [kraniotabes]{**Kraniotabes** adalah kondisi pelunakan atau penipisan tulang tengkorak pada bayi, sedangkan *ping-pong ball sensation* (sensasi bola pingpong) adalah tanda klinis saat tulang tengkorak yang lunak tersebut tertekan ke dalam lalu memantul kembali seperti bola pingpong saat dilepas.} (*pingpong ball sensation*), [tasbih rakhitis]{**Tasbih rakhitis** (dalam istilah medis disebut _rachitic rosary_) adalah **tanda fisik berupa deretan benjolan menyerupai manik-manik tasbih di bagian depan dada**. Benjolan ini terbentuk pada sambungan antara tulang rusuk dan tulang rawan dada (_costochondral junctions_) dan merupakan salah satu ciri khas penyakit rakitis pada bayi atau anak-anak.}, penebalan pergelangan tangan dan kaki akibat pembengkakan epifisis.
+**Gejala dini:** kraniotabes (*pingpong ball sensation*), tasbeh rakhitis, penebalan pergelangan tangan dan kaki akibat pembengkakan epifisis.
 
 **Gejala lanjut:**
 - Kepala: kraniotabes, fontanel mayor lambat menutup (>2 tahun), *caput quadratum*, kepala ceper/asimetris.
-- Toraks: tasbih rakhitis, *pigeon chest*, sulkus Harrison.
-- Kolumna vertebralis: kifosis, lordosis, skoliosis berlebihan; kifosis rakhitis bersifat arcuair.
+- Toraks: tasbeh rakhitis, *pigeon chest*, sulkus Harrison.
+- Tulang belakang: kifosis, lordosis, skoliosis berlebihan; kifosis rakhitis bersifat arcuair.
 - Pelvis sempit.
 - Ekstremitas: pergelangan tangan/kaki ganda, kaki O atau X, *green-stick fracture* pada trauma kecil.
 - Rakhitis dwarfism: tampak pendek akibat kelainan tulang belakang dan ekstremitas bawah.
-- Hipotoni otot: terlambat berjalan/berdiri, *potbelly* dan pseudoasites. 
-- Hipotoni ligamen: hiperekstensi lutut, tungkai mudah dilipat ke atas.
+- Hipotoni otot: terlambat berjalan/berdiri, *potbelly* dan pseudoasites. Hipotoni ligamen: hiperekstensi lutut, tungkai mudah dilipat ke atas.
 
-**Radiologi:** *cupping* pada pergelangan tangan seperti gelas *champagne*; jarak ujung radius-ulna dengan os metakarpal melebar; osteoporosis umum dan densitas tulang berkurang; tasbeh rakhitis dan deformitas tulang toraks.
-
-![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/17959587770000r8443.png)
+**Radiologi:** cupping pada pergelangan tangan seperti gelas champagne; jarak ujung radius-ulna dengan tulang metakarpal melebar; osteoporosis umum dan densitas tulang berkurang; tasbeh rakhitis dan deformitas tulang toraks.
 
 **Kimia darah:** fosfor anorganik plasma rendah (normal **4,5–6,5 mg/dL**); kalsium normal atau subnormal (normal **9–11 mg/dL**); alkali fosfatase serum meningkat. Indikator dini insufisiensi vitamin D: 25-HCC rendah.
 
-**Diagnosis:** riwayat asupan vitamin D dan paparan matahari kurang; gambaran klinis; radiologi (tasbih dan pergelangan tangan dini); kadar fosfor, kalsium, alkali fosfatase serum.
+**Diagnosis:** riwayat asupan vitamin D dan paparan matahari kurang; gambaran klinis; radiologi (tasbeh dan pergelangan tangan dini); kadar fosfor, kalsium, alkali fosfatase serum.
 
 **Terapi:** makanan cukup Ca dan P, paparan matahari/ultraviolet, vitamin D3 **2.000–5.000 SI/hari per oral atau IM selama 2–4 minggu**, atau vitamin D3 aktif (kalsitriol) **0,25–0,50 µg/hari per oral**. Imobilisasi pada stadium aktif untuk mencegah deformitas.
 
 ### Tetani Infantil
 
-Tetani infantil adalah tetani hipokalsemia akibat defisiensi vitamin D. Jadi penyebab utamanya bukan karena infeksi tapi karena penurunan kadar kalsium dalam darah.
+Tetani infantil adalah tetani hipokalsemia akibat defisiensi vitamin D.
 
-- Tetani manifes: spasme karpopedal, konvulsi umum, laringospasme.
-- Tetani laten: gejala timbul bila dirangsang; cara merangsang: Chvostek, Trousseau, Lust, dan Erb.
+- Manifes: spasme karpopedal, konvulsi umum, laringospasme.
+- Laten: gejala timbul bila dirangsang; cara Chvostek, Trousseau, Lust, dan Erb.
 - Diagnosis: gejala tetani laten/manifes, tanda rakhitis, hipokalsemia **7,0–7,5 mg/dL**.
 - Diagnosis banding: tetani hipokalsemik, hipomagnesemik, gastrik, dan iatrogenik (transfusi tukar, pasca-asidosis).
 - Pengobatan: kalsium laktat per oral **10–12 g/hari selama 10 hari** atau kalsium glukonat 10% **5–10 mL IV**. Jika konvulsi/laringospasme: sedatif, relaksan otot/antikonvulsan, oksigen, intubasi; tangani rakhitis.
@@ -343,24 +340,21 @@ Penyebab: intake berlebihan, misalnya vitamin D **3.000 SI oral/hari selama bebe
 
 Gejala: mual, anoreksia, muntah, konstipasi; hiperkalsiuria/batu ginjal; hipotoni, pucat, iritabel; hiperkalsemia dan kalsifikasi metastatik; osteoporosis dan kalsifikasi metastatik pada X-ray.
 
-**Terapi**: hentikan vitamin D dan kurangi kalsium. **Kasus berat**: aluminium hidroksida per oral dan kortison.
+Terapi: hentikan vitamin D dan kurangi kalsium. Kasus berat: aluminium hidroksida per oral dan kortison.
 
 ## Vitamin K
 
-Vitamin K adalah senyawa **naftokuinon**. Fungsinya membantu pembentukan faktor pembekuan yang bergantung pada vitamin K: faktor **II, VII, IX, X**. Vitamin K disintesis oleh flora usus.
+Vitamin K adalah senyawa naftokuinon. Fungsinya membantu pembentukan faktor pembekuan yang bergantung pada vitamin K: **II, VII, IX, X**. Vitamin K disintesis flora usus.
 
 **Risiko defisiensi:** neonatus terutama prematur, penggunaan antibiotik lama, dan malabsorpsi lemak.
 
-Defisiensi vitamin K menyebabkan [diatesis hemoragik]{**Diatesis hemoragik** (atau diatesis perdarahan) adalah kondisi medis ketika seseorang memiliki kecenderungan tidak normal untuk mudah memar atau mengalami perdarahan berlebihan, baik secara spontan maupun setelah cedera ringan atau tindakan medis.}, gangguan fase II pembekuan, terutama kekurangan protrombin. Pada neonatus dapat terjadi *hemorrhagic disease of the newborn* (HDN): melena neonatorum, perdarahan umbilikus, epistaksis, purpura, perdarahan intrakranial, hematemesis, dan lain-lain.
+Defisiensi vitamin K menyebabkan diatesis hemoragik, gangguan fase II pembekuan, terutama kekurangan protrombin. Pada neonatus dapat terjadi *hemorrhagic disease of the newborn* (HDN): melena neonatorum, perdarahan umbilikus, epistaksis, purpura, perdarahan intrakranial, hematemesis, dan lain-lain.
 
 - Diagnosis banding melena: *melena spuria* akibat tertelan darah ibu saat persalinan atau darah dari puting susu lecet.
-- **Terapi**: vitamin K **1 mg** per oral atau IM; dapat diulangi tiap **8 jam**.
-
-### Hipervitaminosis K
-
-- Dapat menyebabkan hemolisis eritrosit, anemia hemolitik, hiperbilirubinemia indirek, ikterus hemolitik hingga kernikterus, dan hemoglobinuria.
+- Terapi: vitamin K **1 mg** per oral atau IM; dapat diulangi tiap **8 jam**.
+- Hipervitaminosis K dapat menyebabkan hemolisis eritrosit, anemia hemolitik, hiperbilirubinemia indirek, ikterus hemolitik hingga kernikterus, dan hemoglobinuria.
 - Pencegahan neonatus/prematur: vitamin K **1 mg** IM atau oral secukupnya, jangan berlebihan.
-- **Terapi kelebihan**: hentikan vitamin K, atasi anemia, transfusi tukar bila perlu.
+- Terapi kelebihan: hentikan vitamin K, atasi anemia, transfusi tukar bila perlu.
 
 # Mineral
 
@@ -368,30 +362,30 @@ Mineral adalah zat gizi anorganik dan merupakan abu jaringan biologik sebagai si
 
 ## Fungsi Mineral
 
-1. **Bahan pembangun** (*building material*): sebagian besar mineral terdapat dalam tulang (Ca, P); sebagian kecil dalam molekul esensial (Fe dalam hemoglobin).
-2. **Pengatur tubuh**(*body regulator*): mengatur reaksi fisiko-kimiawi dalam metabolisme esensial, antara lain keseimbangan asam-basa (Na, Cl, Ca), transmisi rangsang saraf (Ca, Na), oksidasi (Fe), dan kontraksi otot (Ca, Na).
+1. **Bahan pembangun:** sebagian besar mineral terdapat dalam tulang (Ca, P); sebagian kecil dalam molekul esensial (Fe dalam hemoglobin).
+2. **Pengatur tubuh:** mengatur reaksi fisiko-kimiawi dalam metabolisme esensial, antara lain keseimbangan asam-basa (Na, Cl, Ca), transmisi rangsang saraf (Ca, Na), oksidasi (Fe), dan kontraksi otot (Ca, Na).
 
 ## Klasifikasi Mineral
 
 - **Mineral esensial**
-  - Makromineral/makroelemen: Ca, P, K, Na, Cl, Mg, S.
-  - Mikromineral/*trace element*/unsur renik: Fe, I, Cu, Zn, Mn, Co, Se, F, Cr, Mo; berperan sebagai aktivator sistem enzim dan hormon.
+  - Makromineral: Ca, P, K, Na, Cl, Mg, S.
+  - Mikromineral/unsur renik: Fe, I, Cu, Zn, Mn, Co, Se, F, Cr, Mo; berperan sebagai aktivator sistem enzim dan hormon.
 - **Mineral dengan fungsi belum jelas:** Al, As, B, Cd, Sr, V dalam jumlah kecil.
-- **Kontaminan makanan/minuman:** Au, Ag, Pb, Ni, dan lain-lain; tidak memiliki fungsi dan bahkan bisa toksik.
+- **Kontaminan makanan/minuman:** Au, Ag, Pb, Ni, dan lain-lain; tidak memiliki fungsi dan dapat toksik.
 
-Sumber mineral terutama makanan nabati, zat gizi organik, dan garam organik. Defisiensi yang dikenal di negara berkembang/Indonesia: Defisiensi Fe (anemia gizi), I (gondok endemik), Ca (gangguan tulang/tetani), Co/Cu/Mn (anemia).
+Sumber mineral terutama makanan nabati, zat gizi organik, dan garam organik. Defisiensi yang dikenal di negara berkembang/Indonesia: Fe (anemia gizi), I (gondok endemik), Ca (gangguan tulang/tetani), Co/Cu/Mn (anemia).
 
 ## Anemia Gizi
 
-**Etiologi**: defisiensi protein; mineral terutama Fe, dapat juga Co, Cu, Mn; vitamin terutama B6, B12, folat, juga C dan A. **Faktor pemberat**: infeksi dengan demam tinggi dan infestasi cacing tambang atau *Entamoeba histolytica*.
+Etiologi: defisiensi protein; mineral terutama Fe, dapat juga Co, Cu, Mn; vitamin terutama B6, B12, folat, juga C dan A. Faktor pemberat: infeksi dengan demam tinggi dan infestasi cacing tambang atau *Entamoeba histolytica*.
 
-- Defisiensi B12, folat, Co → **anemia makrositik normokromik dan megaloblastik**.
-- Defisiensi B6, vitamin C, Cu → **anemia mikrositik hipokromik**.
-- Defisiensi B6 dengan retardasi mental → **anemia megaloblastik herediter**.
+- Defisiensi B12, folat, Co → anemia makrositik normokromik dan megaloblastik.
+- Defisiensi B6, vitamin C, Cu → anemia mikrositik hipokromik.
+- Defisiensi B6 dengan retardasi mental → anemia megaloblastik herediter.
 
 ## Gondok Endemik
 
-Gondok/goiter adalah **pembesaran kelenjar tiroid**. Gondok disebut endemik bila prevalensi dalam masyarakat **≥10%**.
+Gondok/goiter adalah pembesaran kelenjar tiroid. Gondok disebut endemik bila prevalensi dalam masyarakat **≥10%**.
 
 **Penyebab:** defisiensi iodium dalam makanan/minuman (umumnya di pegunungan), kelebihan iodium, dan zat goitrogenik (misalnya sayur kol).
 
@@ -402,9 +396,10 @@ Gondok/goiter adalah **pembesaran kelenjar tiroid**. Gondok disebut endemik bila
 - Sumber iodium: garam beriodium dan makanan laut.
 
 # Nutrisi pada Anak
+
 ## Ilmu Gizi dan Makanan
 
-Ilmu gizi adalah ilmu yang mempelajari hubungan antara makanan dengan kesehatan dan penyakit.
+Ilmu gizi mempelajari hubungan antara makanan dengan kesehatan dan penyakit.
 
 ### Bidang Lingkup Ilmu Gizi
 
@@ -442,7 +437,7 @@ Protein merupakan elemen esensial bagi pertumbuhan dan penggantian sel jaringan 
 **Ukuran pemanfaatan protein:**
 
 - Nilai cerna (*digestibility*) = protein yang diabsorpsi ÷ protein yang dimakan × 100%.
-- Nilai biologik (BV) = protein yang ditahan tubuh ÷ protein yang diabsorpsi × 100%.
+- Nilai biologik (*Biological Value*/BV) = protein yang ditahan tubuh ÷ protein yang diabsorpsi × 100%.
 - *Net protein utilization* (NPU) = protein yang ditahan tubuh ÷ protein yang dimakan × 100%.
 - NPU = nilai cerna × BV.
 
@@ -450,16 +445,19 @@ Protein merupakan elemen esensial bagi pertumbuhan dan penggantian sel jaringan 
 
 ### Fungsi Lemak
 
-Sumber asam lemak esensial (ALE), pengangkut vitamin larut lemak (A, D, E, K), sumber kalori, dan pemberi rasa pada makanan.
+- Sumber asam lemak esensial (ALE).
+- Pengangkut vitamin larut lemak (A, D, E, K).
+- Sumber kalori.
+- Pemberi rasa pada makanan.
 
 ALE adalah PUFA (asam lemak tak jenuh ganda), disebut juga *vitamin-like substance*.
 
-| | ALE omega-6 | ALE omega-3 |
-|---|---|---|
-| Contoh | Asam linoleat, asam arakidonat | Asam alfa-linolenat, EPA, DHA |
-| Sumber yang disebutkan | Kacang-kacangan, minyak nabati | Minyak tubuh ikan laut dalam |
-| Dampak kekurangan | Gangguan pertumbuhan, kelainan kulit, kegagalan reproduksi, perlemakan hati | Gangguan belajar, gangguan ketajaman visual, kelainan neurologik |
-| Fungsi farmakologik | Menurunkan kolesterol | Menurunkan trigliserida |
+|                        | ALE omega-6                                                                 | ALE omega-3                                                      |
+| ---------------------- | --------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| Contoh                 | Asam linoleat, asam arakidonat                                              | Asam alfa-linolenat, EPA, DHA                                    |
+| Sumber                 | Kacang-kacangan, minyak nabati                                              | Minyak tubuh ikan laut dalam                                     |
+| Dampak jika defisiensi | Gangguan pertumbuhan, kelainan kulit, kegagalan reproduksi, perlemakan hati | Gangguan belajar, gangguan ketajaman visual, kelainan neurologik |
+| Fungsi farmakologik    | Menurunkan kolesterol                                                       | Menurunkan trigliserida                                          |
 
 - Rasio kalori lemak terhadap kalori total: bayi dan anak kecil **35–55%**; anak besar **25–35%**.
 - ALE/PUFA minimal **1%** kalori total; optimal sekitar **4%**.
@@ -483,12 +481,11 @@ ALE adalah PUFA (asam lemak tak jenuh ganda), disebut juga *vitamin-like substan
 | 13–15 tahun | 60 | 60 |
 | 16–19 tahun | 50 | 50 |
 
-**Rumus kebutuhan cairan Holliday–Segar:**
+### Rumus kebutuhan cairan Holliday–Segar:
+
 - Berat 1–10 kg: **100 mL/kg**.
 - Berat 11–20 kg: **1.000 mL + 50 mL untuk setiap kg di atas 10 kg**.
 - Berat >20 kg: **1.500 mL + 20 mL untuk setiap kg di atas 20 kg**.
-
-> Catatan: angka rumus di atas ditulis sebagai kebutuhan total harian menurut pembagian rentang berat badan.
 
 **Konversi energi:** 1 kcal = **4,175 joule**.
 
@@ -504,13 +501,13 @@ Bila makanan adekuat:
 
 - Vitamin A **1.500 SI/hari** dapat diberikan pada bayi ASI eksklusif dengan ibu bergizi kurang/asupan vitamin atau provitamin A ibu kurang; juga pada bayi susu formula dengan jumlah tidak adekuat atau makanan tambahan kurang vitamin A.
 - Bila tidak mendapat suplementasi vitamin A, bayi sebaiknya mengikuti program vitamin A **2 kali/tahun**.
-- Catatan bahan ajar: vitamin D **200 SI** pada bayi ASI eksklusif atau minum susu formula <500 mL/hari; anjuran vitamin D saat ini tertulis **400 SI/hari**.
+- Vitamin D **200 SI** pada bayi ASI eksklusif atau minum susu formula <500 mL/hari; anjuran vitamin D saat ini **400 SI/hari**.
 
 ## Susu Sapi dan Susu Formula
 
 ### Susu Sapi dan Modifikasinya
 
-Bentuk susu sapi: segar, bubuk *full-cream*, pasteurisasi/sterilisasi, evaporasi, dan bubuk skim.
+Bentuk susu sapi: susu sapi segar, susu bubuk *full-cream*, pasteurisasi/sterilisasi (Bear Brand), evaporasi (Carnation), dan bubuk skim (tanpa lemak).
 
 - Susu skim bukan makanan bayi: rendah lemak, ALE, vitamin larut lemak, dan kalori.
 - Susu kental manis bukan makanan bayi.
@@ -566,8 +563,8 @@ Bentuk susu sapi: segar, bubuk *full-cream*, pasteurisasi/sterilisasi, evaporasi
 - 🧤 **Pellagra 4D**: Dermatitis, Diare, Dementia, Death. Bayangkan urutan kulit → usus → pikiran → akibat paling berat.
 - 🩸 **Vitamin K = “K untuk Koagulasi”**: hafalkan faktor **2, 7, 9, 10**.
 - 👁️ **Xeroftalmia naik bertahap**: konjungtiva (X1) → kornea kering (X2) → kornea rusak/lunak (X3).
-- 🦴 **Rakhitis: kepala–dada–tungkai**: kraniotabes/fontanel, tasbeh dada, lalu deformitas anggota gerak.
+- 🦴 **Rakhitis: kepala–dada–tungkai**: kraniotabes/fontanel, tasbih dada, lalu deformitas anggota gerak.
 - 💧 **Holliday–Segar: 100–50–20**: 100 mL/kg untuk 10 kg pertama, 50 mL/kg untuk 10 kg kedua, 20 mL/kg untuk sisanya.
-- 📈 **Berat bayi per triwulan makin kecil**: 700–1.000, 500–600, 350–450, 250–350 gram per bulan.
+- 📈 **Kenaikan berat bayi per triwulan makin kecil**: 700–1.000, 500–600, 350–450, 250–350 gram per bulan.
 
 
