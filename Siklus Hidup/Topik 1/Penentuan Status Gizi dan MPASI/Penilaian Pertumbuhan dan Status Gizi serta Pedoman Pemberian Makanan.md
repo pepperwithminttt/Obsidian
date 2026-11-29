@@ -1,0 +1,165 @@
+# Penilaian Pertumbuhan dan Status Gizi
+## Pemantauan Pertumbuhan
+
+Anak yang sehat akan tumbuh dan berkembang dengan baik. Penilaian pertumbuhan dengan KMS memperhatikan **trend atau kecenderungan**, yaitu arah garis pertumbuhan.
+
+- Garis pertumbuhan yang naik sejajar dengan garis pada grafik: pertumbuhan baik.
+- Garis mendatar atau menurun: pertumbuhan tidak baik.
+- Berat badan naik tetapi menjauhi garis pada grafik: pertumbuhan tidak baik.
+- Penilaian trend tidak memandang letak BB pada KMS dan tidak dapat digunakan untuk menentukan status gizi.
+
+Hambatan pertumbuhan dapat terjadi sebelum penurunan status gizi dan sebelum muncul tanda klinis gizi kurang atau gizi buruk. Anak dapat tetap aktif dan tidak terlihat sakit atau kurus. Hambatan pertumbuhan dapat terjadi pada semua status gizi.
+
+## Menentukan Status Gizi
+
+Status gizi ditentukan berdasarkan **berat badan menurut tinggi/panjang badan (BB/TB atau BB/PB)**, bukan BB menurut umur seperti pada KMS. KMS digunakan untuk pemantauan tumbuh kembang anak.
+
+Standar rujukan:
+
+- WHO 2006: standar deviasi (SD/z-score).
+- CDC-NCHS 2000: persentil.
+- Rekomendasi IDAI untuk BB/TB, BB/U, TB/U: usia <5 tahun memakai WHO 2006; usia >5 tahun memakai CDC-NCHS 2000.
+- BMI/U untuk obesitas dan overweight: usia <2 tahun memakai WHO 2006; usia >2 tahun memakai CDC-NCHS 2000.
+
+## Membaca Indikator
+
+| Z-score | BB/TB (status gizi) | BB/U | TB/U |
+|---|---|---|---|
+| > +3 SD | Obesitas | — | — |
+| > +2 SD | Berat badan lebih | Berat badan lebih | — |
+| > +1 SD | Risiko berat badan lebih | — | — |
+| Median | Normal | Normal | Normal |
+| < −2 SD | Gizi kurang | Berat badan kurang | Pendek |
+| < −3 SD | Gizi buruk | Berat badan sangat kurang | Sangat pendek |
+
+Interpretasi perlu melihat BB/TB, BB/U, dan TB/U bersama-sama. BB/TB rendah dengan BB/U rendah dapat menunjukkan anak sedang mengalami kekurangan asupan; BB/TB normal dengan BB/U dan TB/U rendah dapat menunjukkan anak saat ini tampak normal dengan riwayat malnutrisi.
+
+## Persentase Berat Badan Ideal
+
+Berat badan ideal ditentukan dari tinggi aktual anak menggunakan grafik pertumbuhan. Persentase berat badan ideal:
+
+**Berat aktual ÷ berat ideal × 100%**
+
+Klasifikasi status nutrisi (kriteria Waterlow, 1972):
+
+- >120%: obesitas.
+- >110–120%: overweight/berat lebih.
+- >90–110%: normal.
+- >80–90%: malnutrisi ringan (gizi kurang).
+- >70–80%: malnutrisi sedang (gizi kurang).
+- <70%: malnutrisi berat/gizi buruk.
+
+Klasifikasi tambahan pada materi:
+
+- **BB/U:** >120% berat badan lebih; 80–120% berat badan baik; 60–80% berat badan kurang; <60% berat badan sangat kurang.
+- **TB/U:** 90–110% perawakan normal; 70–<90% pendek; <70% sangat pendek.
+
+## Kebutuhan Kalori dan Catch-Up Growth
+
+Metode menghitung kebutuhan energi meliputi kalorimetri indirek (paling akurat), rumus Harris-Benedict, WHO (REE), rumus Schofield (REE), dan RDA (metode simpel).
+
+| Usia | RDA (kkal/kg BB) |
+|---|---:|
+| 4–6 tahun | 90 |
+| 7–9 tahun | 80 |
+| 10–12 tahun | Laki-laki 60–70; perempuan 50–60 |
+| 12–18 tahun | Laki-laki 50–60; perempuan 40–50 |
+
+Anak yang tumbuh di bawah normal akibat malnutrisi atau penyakit memerlukan tambahan kalori dan protein untuk mencapai percepatan pertumbuhan (**catch-up growth**).
+
+**Kkal = RDA (kkal/kg) sesuai usia tinggi aktual × berat ideal (kg)**
+
+Usia tinggi aktual adalah usia pada persentil ke-50 tinggi badan yang sesuai dengan tinggi anak. Berat ideal juga dicari sesuai tinggi aktual.
+
+# Pemberian Makan dan MPASI
+## Periode Pemberian Makan
+
+Setiap bayi seharusnya mendapat ASI eksklusif selama 6 bulan pertama kehidupannya, termasuk inisiasi menyusu dini (IMD). Untuk memenuhi kebutuhan nutrisinya, bayi mendapat MPASI yang cukup dan aman. ASI diteruskan sampai usia 2 tahun atau lebih.
+
+MPASI mulai diberikan saat kebutuhan zat nutrien tidak dapat dipenuhi ASI. Kesiapan saluran cerna, oromotor, dan psikologis menjadi pertimbangan.
+
+MPASI harus:
+
+- **Tepat waktu:** diberikan saat kebutuhan nutrien tidak dapat dipenuhi ASI.
+- **Adekuat:** mencukupi kebutuhan zat nutrien yang diperlukan.
+- **Aman:** higienis dalam persiapan, pemberian, dan penyimpanan.
+- **Diberikan dengan cara yang tepat:** mengikuti tanda lapar dan kenyang bayi, tekstur, jumlah, frekuensi, serta cara pemberiannya.
+
+## Tekstur, Frekuensi, dan Jumlah
+
+Tingkatkan konsistensi dan variasi makanan sesuai usia. Sejak 6 bulan bayi mampu makan makanan lumat/puree, makanan saring, dan makanan setengah padat. Pada usia 12 bulan, bayi telah dapat menerima makanan keluarga.
+
+| Usia | Tekstur | Frekuensi | Jumlah dan selingan |
+|---|---|---|---|
+| 6–8 bulan | Mulai dengan bubur halus, lembut, cukup kental; bertahap menjadi lebih kasar | 2–3 kali/hari; ASI tetap sering diberikan | Mulai 2–3 sendok makan setiap kali makan, bertahap sampai ½ mangkuk (±125 ml); selingan 1–2 kali sesuai nafsu makan |
+| 9–11 bulan | Nasi tim kasar; lauk dicincang atau diparut | 3–4 kali/hari; ASI tetap diberikan | Sekitar ½ mangkuk; selingan 1–2 kali sesuai keinginan bayi |
+| 12–23 bulan | Makanan keluarga; bila perlu dicincang atau disaring kasar | 3–4 kali/hari; ASI tetap diberikan | ¾–1 mangkuk (175–250 ml); selingan 1–2 kali sesuai nafsu makan |
+
+Finger food dapat diperkenalkan setelah usia 8 bulan. Anak yang tidak mendapat ASI diberi tambahan formula 1–2 gelas/hari dan 1–2 ekstra makanan/hari.
+
+## Panduan Menurut Usia
+
+**Bayi 0–6 bulan** 🍼
+
+- ASI eksklusif sampai dengan 6 bulan.
+- ASI on demand, minimal 8 kali/hari (tiap 3 jam).
+- Berikan ASI jika bayi menunjukkan tanda lapar, seperti gelisah, menghisap jari, atau menggerakkan bibir.
+- Pastikan bayi menyusu hingga payudara kosong, lalu pindah ke payudara yang lain.
+- Tidak memberikan makanan atau minuman lain selain ASI.
+
+**Bayi 6–12 bulan** 🍲
+
+- ASI tetap diberikan on demand.
+- Mulai MPASI dengan satu jenis makanan, bukan kombinasi. Evaluasi beberapa hari untuk melihat toleransi sebelum mencoba jenis lain.
+- Usia 6–8 bulan: mulai 2–3 sendok bubur/tim saring, 2–3 kali/hari; tingkatkan bertahap. Selingan 1–2 kali.
+- Usia 9–11 bulan: nasi tim kasar dengan lauk dicincang atau diparut. Berikan sekitar ½ mangkuk, 3–4 kali/hari; selingan 1–2 kali sesuai keinginan bayi.
+- Air minum selain ASI/susu boleh diberikan.
+
+**Anak usia 1–2 tahun** 🍚
+
+- ASI masih tetap diberikan.
+- Lanjutkan makan 3–4 kali/hari; mulai perkenalkan makanan keluarga, ¾–1 mangkuk tiap makan, dan selingan.
+- Bantu dan biarkan anak makan sendiri.
+- Berikan variasi makanan (rasa, warna, bau).
+- Tawarkan beberapa kali hingga anak mau dan terbiasa.
+
+## Responsive Feeding
+
+Ibu atau pengasuh merespons tanda lapar dan kenyang yang ditunjukkan balita. Ajak bicara dan lakukan kontak mata selama pemberian makan. Makan adalah proses belajar dan bentuk kasih sayang orang tua-anak. Beri kesempatan anak mencoba sendiri, merasakan, dan bereksperimen.
+
+**Tanda lapar:**
+
+- Gerakan menghisap atau mengecapkan bibir.
+- Membuka mulut ketika melihat sendok/makanan.
+- Memasukkan tangan ke mulut atau menangis.
+- Mencondongkan tubuh ke arah makanan atau berusaha menjangkaunya.
+
+**Tanda kenyang:**
+
+- Memalingkan muka.
+- Menutup mulut dengan tangan.
+- Rewel atau menangis.
+- Tertidur.
+
+## Keamanan dan Sumber Makanan
+
+- Cuci tangan pengasuh dan bayi.
+- Cuci semua peralatan dan tempat makan.
+- Jangan menggunakan peralatan makan bersama-sama.
+- Jangan mengunyah makanan terlebih dahulu.
+- Simpan makanan di tempat tertutup.
+
+MPASI dapat berupa makanan buatan sendiri atau komersial. Makronutrien meliputi karbohidrat sebagai sumber energi, protein sebagai zat pembangun, dan lemak yang diperlukan untuk mielinisasi. Vitamin dan mineral membantu metabolisme tubuh.
+
+Contoh sumber karbohidrat: nasi, mi, kentang, roti, biskuit, makaroni, dan spageti. Sumber protein antara lain tempe, kacang-kacangan, ikan, dan hasil laut.
+
+# Rangkuman Hafalan ⭐
+
+- **ASI eksklusif 6 bulan**, MPASI mulai usia **6 bulan**, ASI diteruskan hingga **2 tahun atau lebih**.
+- Usia **6–8 bulan:** 2–3 kali makan/hari, mulai 2–3 sendok makan, bertahap sampai ±125 ml.
+- Usia **9–11 bulan:** 3–4 kali makan/hari, sekitar ½ mangkuk.
+- Usia **12–23 bulan:** 3–4 kali makan/hari, ¾–1 mangkuk (175–250 ml).
+- **Status gizi utama: BB/TB atau BB/PB**, bukan BB/U dari KMS. KMS untuk memantau pertumbuhan.
+- Persentase BB ideal = **berat aktual ÷ berat ideal × 100%**.
+- Ingat empat syarat MPASI: **tepat waktu, adekuat, aman, dan diberikan dengan cara yang tepat**.
+- Tips menghafal tanda lapar: bayi “mencari makanan”—mulut menghisap/membuka, tangan ke mulut, tubuh mendekat. Tanda kenyang: “menolak atau berhenti”—memalingkan muka, menutup mulut, rewel, atau tertidur. 🧠
