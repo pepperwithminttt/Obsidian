@@ -1,4 +1,4 @@
-# Latihan Ujian Final Blok Reproduksi
+﻿# Latihan Ujian Final Blok Reproduksi
 
 **Petunjuk:** Pilih satu jawaban paling tepat. Kerjakan soal sebelum membuka kunci. Soal ini disusun sebagai latihan integratif dari catatan dalam folder Reproduksi; gunakan protokol kuliah/rumah sakit yang berlaku bila ada perbedaan ambang atau tata laksana.
 
