@@ -459,9 +459,9 @@ Angka frekuensi berikut adalah jumlah kejadian per 1.000.000 dosis.
 
 ## Rangkuman Rute Pemberian Vaksin
 
-|Rute|Vaksin|
-|---|---|
-|**Oral**|OPV (_oral polio vaccine_), rotavirus|
-|**Intramuskular (IM)**|DTwP, DTaP, DT, Td, TT, hepatitis B, IPV, Hib, PCV-7|
-|**Subkutan (SK)**|Campak, demam kuning|
-|**Intradermal (ID)**|BCG (vaksin TBC)|
+| Rute                   | Vaksin                                               |
+| ---------------------- | ---------------------------------------------------- |
+| **Oral**               | OPV (_oral polio vaccine_), rotavirus                |
+| **Intramuskular (IM)** | DTwP, DTaP, DT, Td, TT, hepatitis B, IPV, Hib, PCV-7 |
+| **Subkutan (SK)**      | Campak, demam kuning                                 |
+| **Intradermal (ID)**   | BCG (vaksin TBC)                                     |
