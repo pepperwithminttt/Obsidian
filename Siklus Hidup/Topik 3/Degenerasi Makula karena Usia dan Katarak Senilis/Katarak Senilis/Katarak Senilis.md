@@ -154,7 +154,7 @@ Penilaian dapat meliputi:
   - Faktor predisposisi yang perlu ditanyakan antara lain penggunaan steroid jangka panjang, miopia tinggi, dan riwayat penyakit mata.
   - Komorbiditas yang perlu dinilai antara lain bilik mata sempit dan pupil kecil.
 - **Tekanan intraokular (TIO):** mengukur tekanan di dalam mata.
-- **Segmen posterior:** dinilai dengan pemeriksaan fundus. Bila fundus tidak dapat terlihat karena kekeruhan, dokter mata dapat mempertimbangkan USG B-scan.
+- **Segmen posterior:** dinilai dengan pemeriksaan fundus. Bila fundus tidak dapat terlihat karena kekeruhan, dokter mata dapat mempertimbangkan **USG B-scan**.
 - **Kondisi sistemik:** dinilai untuk mengenali penyakit yang dapat memengaruhi penanganan.
 
 Kriteria untuk **menegakkan diagnosis katarak senilis** meliputi:
