@@ -24,11 +24,23 @@ Untuk mulai belajar bioinformatika klinis, tidak perlu menguasai setiap basis da
 
 Basis data DNA genomik **menyimpan dan mengatur data** pada tingkat DNA, dari penanda genetik kecil hingga fragmen genom besar. Data ini membantu mempelajari struktur gen, lokasi kromosom, dan variasi genetik antarorganisme.
 
-| Jenis | Makna dan isi | Kegunaan/lokasi |
-|---|---|---|
-| **STS (Sequence-Tagged Sites)** | “Landmark” genomik berupa urutan yang diketahui, sekitar **500 bp** | Posisi peta; berguna untuk pemetaan dan studi linkage. Probe Database (NCBI) |
-| **GSS (Genome Survey Sequences)** | Fragmen genom acak, bukan cDNA; termasuk ujung BAC/YAC, exon-trapped sequences, dan fragmen Alu-PCR | GenBank GSS Division |
-| **HTGS (High-Throughput Genomic Sequence)** | Data genom awal/belum selesai | Dirilis cepat oleh pusat sekuensing (misalnya DDBJ, EMBL, GenBank) agar dapat segera diakses; GenBank HTGS Division |
+| Tipe                                        | Makna                                                                 | Kegunaan                                                                                     | Disimpan di               |
+| ------------------------------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ------------------------- |
+| **STS (Sequence-Tagged Sites)**             | “*Landmark*” genomik berupa urutan yang diketahui, sekitar **500 bp** | Posisi peta diketahui; berguna untuk pemetaan dan studi linkage                              | Probe Database (NCBI)     |
+| **GSS (Genome Survey Sequences)**           | Fragmen genomik **acak**                                              | Data genomik (bukan cDNA), termasuk ujung BAC/YAC, sekuens exon-trapped, dan fragmen Alu-PCR | GenBank **GSS** Division  |
+| **HTGS (High-Throughput Genomic Sequence)** | Data genom awal atau belum selesai                                    | Dirilis cepat oleh pusat sekuensing (misalnya DDBJ, EMBL, GenBank) agar dapat segera diakses | GenBank **HTGS** Division |
+
+
+> [!NOTE] Catatan💡
+> - *Landmark* = Penanda.
+> - **Bp** = pasangan basa (_base pairs_). Pasangan basa adalah dua “huruf” DNA yang berpasangan: **A dengan T**, atau **C dengan G**.
+> - Studi **linkage** adalah penelitian yang melacak gen atau penanda DNA yang diwariskan bersama karena letaknya berdekatan pada kromosom.
+> - **cDNA** (_complementary DNA_) adalah DNA yang dibuat dari RNA, biasanya untuk mewakili gen yang sedang diekspresikan dan tidak mencakup intron.
+> - **Ujung BAC/YAC** adalah bagian ujung DNA sisipan pada BAC atau YAC.
+> - **BAC** (_bacterial artificial chromosome_) dan **YAC** (_yeast artificial chromosome_) adalah alat laboratorium untuk membawa, menyimpan, dan memperbanyak potongan DNA genomik dari organisme yang diteliti—misalnya fragmen DNA manusia yang berisi satu atau beberapa gen—di dalam sel bakteri (BAC) atau ragi (YAC).
+> - **Sekuens exon-trapped** adalah potongan DNA yang diidentifikasi karena mengandung ekson. Disebut **exon-trapped** karena metode ini “menjebak” atau mengidentifikasi bagian DNA yang mengandung **ekson**. Fragmen DNA dimasukkan ke konstruksi uji; jika ada ekson, sel dapat memprosesnya menjadi RNA yang menunjukkan bahwa ekson tersebut ada.
+> - **Fragmen Alu-PCR** adalah potongan DNA yang diperbanyak dengan PCR menggunakan urutan Alu sebagai penanda; Alu adalah elemen DNA berulang yang banyak ditemukan pada genom manusia.
+> - **HTGS (High-Throughput Genomic Sequence)** adalah data genom yang dihasilkan melalui sekuensing berskala besar dan cepat (*high throughput*). Karena skalanya besar jadi proses sequencing-nya cenderung memakan waktu, oleh karena itu, data awalnya dirilis lebih cepat agar peneliti bisa mulai mengaksesnya sambil proses penyusunan genom dilanjutkan.
 
 # Mengapa Populasi Penting?
 
