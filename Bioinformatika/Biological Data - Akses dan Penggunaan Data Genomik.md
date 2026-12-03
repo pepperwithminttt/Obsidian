@@ -75,6 +75,8 @@ Fokusnya meliputi kanker, penyakit infeksi, penyakit otak dan neurodegeneratif, 
 | Varian dan SNP                    | **dbSNP**, **gnomAD**, **HGMD**                                                                                                                                                                                                                         |
 | Protein                           | **UniProt**, **Protein Data Bank (PDB)**                                                                                                                                                                                                                |
 
+#Ingat tabel di atas!
+
 Pencarian data dapat dimulai dengan **nama gen** (misalnya BRCA1), **nomor accession** (misalnya NM_007294), atau **nama organisme** (misalnya *Homo sapiens*). Pilih format sesuai kebutuhan. Data dapat diunduh dan proses pencarian/unduh dapat diotomatisasi dengan **NCBI EDirect**, **Biopython (Python)**, atau **Bioconductor (R)**.
 
 ## Web-Based dan Command-Line Tools
@@ -85,18 +87,39 @@ Pencarian data dapat dimulai dengan **nama gen** (misalnya BRCA1), **nomor acces
 | Cocok untuk pemula dan **dataset kecil**; akses mudah, visualisasi cepat | Lebih fleksibel, reproduktif, dan scalable; penting untuk **dataset besar** seperti NGS dan multi-omics |
 | Contoh: NCBI, Ensembl, UCSC Genome Browser, EBI                          | Mendukung scripting dan otomatisasi dengan Python, R, Bash. Contoh: BLAST+, GATK, Bioconductor, Bowtie  |
 
-# Format Berkas Genomik
+# Format File Genomik yang Umum Digunakan
 
-| Format | Isi | Penggunaan umum |
-|---|---|---|
-| **FASTA (.fa)** | Urutan saja (DNA atau protein) | BLAST, alignment |
-| **GenBank (.gb)** | Urutan + anotasi | Fitur gen, CDS, ekson |
-| **FASTQ (.fq)** | Raw reads + skor kualitas (Phred) | Keluaran langsung sequencer NGS |
+| Format               | Isi                                            | Penggunaan umum                     |
+| -------------------- | ---------------------------------------------- | ----------------------------------- |
+| **FASTA (.fa)**      | Urutan saja (DNA atau protein)                 | BLAST, alignment                    |
+| **GenBank (.gb)**    | Urutan + anotasi                               | Fitur gen, CDS, ekson               |
+| **FASTQ (.fq)**      | Raw reads + skor kualitas (**Phred**)          | Keluaran langsung sequencer NGS     |
 | **SAM / BAM / CRAM** | Reads yang disejajarkan dengan genom referensi | Variant calling; dilihat dengan IGV |
-| **VCF (.vcf)** | Varian: kromosom, posisi, REF, ALT, genotipe | Laporan klinis, gnomAD, ClinVar |
-| **GFF / GTF** | Koordinat gen, ekson, transkrip | Anotasi genom |
+| **VCF (.vcf)**       | Varian: kromosom, posisi, REF, ALT, genotipe   | Laporan klinis, gnomAD, ClinVar     |
+| **GFF / GTF**        | Koordinat gen, ekson, transkrip                | Anotasi genom                       |
+
+#Ingat tabel di atas!
 
 💡 **Periksa genome build saat membaca koordinat varian.** GRCh37 (hg19) dan GRCh38 (hg38) dapat memberi koordinat berbeda untuk varian yang sama. **T2T-CHM13 (2022)** adalah genom manusia pertama yang bebas celah.
+
+
+> [!NOTE] Catatan💡
+> - **CDS** (_coding sequence_) adalah bagian urutan DNA atau RNA yang berisi instruksi untuk membuat protein.
+> - **Sequencer NGS** adalah alat yang membaca urutan DNA dalam jumlah besar secara cepat. NGS (_next-generation sequencing_) menghasilkan data urutan mentah yang biasanya disimpan dalam format **FASTQ**.
+> - **FASTA** = nama format untuk menyimpan urutan DNA atau protein.
+> - **FASTQ** = nama format untuk menyimpan urutan beserta skor kualitasnya.
+> - **SAM** = _Sequence Alignment/Map_.
+> - **BAM** = _Binary Alignment/Map_; versi biner SAM.
+> - **CRAM** = format terkompresi untuk data alignment.
+> - **VCF** = _Variant Call Format_.
+> - **GFF** = _General Feature Format_.
+> - **GTF** = _Gene Transfer Format_.
+
+Alur sederhananya:
+
+**FASTQ** = _raw reads_ (urutan DNA mentah + skor kualitas) → **BAM** = _aligned reads_ (reads yang sudah dicocokkan ke genom referensi) → **VCF** = varian yang terdeteksi → **Laporan** = varian yang sudah diberi anotasi dan diklasifikasikan.
+
+![gh](https://raw.githubusercontent.com/pepperwithminttt/Obsidian/main/ImagesDump/SiklusHidup/1796319768000jyl55s.png)
 
 # Membaca dan Menafsirkan Laporan Varian
 
@@ -110,7 +133,7 @@ Alur praktis untuk menafsirkan laporan genetik:
 
 ## Contoh Farmakogenomik: CYP2C19 dan Clopidogrel
 
-Clopidogrel adalah **prodrug** yang harus diaktifkan di hati oleh enzim **CYP2C19**. Pada metabolizer buruk, clopidogrel tidak cukup diubah ke bentuk aktif sehingga stent dapat mengalami pembekuan.
+Clopidogrel adalah **prodrug** yang harus diaktifkan di hati oleh enzim **CYP2C19**. Pada metabolizer buruk (CYP2C19 *poor metabolizer*), jumlah clopidogrel yang diubah ke bentuk aktif kurang sehingga stent dapat mengalami pembekuan darah.
 
 | Genotipe CYP2C19 | Fenotipe | Aktivasi clopidogrel | Rekomendasi |
 |---|---|---|---|
