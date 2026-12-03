@@ -44,7 +44,7 @@ Basis data DNA genomik **menyimpan dan mengatur data** pada tingkat DNA, dari pe
 
 # Mengapa Populasi Penting?
 
-Frekuensi alel dapat berbeda antar populasi. Basis data referensi masih didominasi data Eropa, sehingga varian yang umum pada orang Indonesia dapat tampak “langka” dan keliru disebut patogenik. Hasil **VUS** juga lebih sering muncul pada populasi yang kurang terwakili. Selalu periksa frekuensi alel pada populasi yang sesuai, misalnya di **gnomAD** atau **GenomeAsia**. 🌏
+Frekuensi alel dapat berbeda antar populasi. Basis data referensi masih didominasi data Eropa, sehingga varian yang umum pada orang Indonesia dapat tampak “langka” dan keliru disebut patogenik. Hasil [**VUS**]{**VUS** (_Variant of Uncertain Significance_) adalah varian DNA yang belum cukup bukti untuk dinilai sebagai penyebab penyakit atau sebagai varian yang tidak berbahaya. Artinya, dampaknya **belum diketahui**.} juga lebih sering muncul pada populasi yang kurang terwakili. Selalu periksa frekuensi alel pada populasi yang sesuai, misalnya di **gnomAD** atau **GenomeAsia**. 🌏
 
 Contoh perbedaan populasi:
 
