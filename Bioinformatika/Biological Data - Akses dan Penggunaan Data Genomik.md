@@ -6,11 +6,11 @@ Untuk mulai belajar bioinformatika klinis, tidak perlu menguasai setiap basis da
 
 # Jenis Data Genomik 🧬
 
-**Data genomik** adalah informasi **urutan DNA lengkap** suatu organisme, mencakup gen, elemen regulator, dan wilayah non-coding.
+**Data genomik** adalah informasi **urutan DNA lengkap** suatu organisme, mencakup **gen, elemen regulator, dan wilayah non-coding**.
 
-- **Whole Genome Sequence (WGS):** seluruh rangkaian DNA organisme. Genom manusia memiliki sekitar **3,2 miliar basa**.
-- **Exome Sequence (WES):** hanya wilayah pengkode, yaitu ekson. Contoh penggunaan: pemeriksaan ekson untuk penyakit langka.
-- **SNP dan varian:** polimorfisme nukleotida tunggal atau varian struktural. Contoh: rsID di dbSNP.
+- ***Whole Genome Sequence (WGS)***: seluruh rangkaian DNA organisme. Genom manusia memiliki sekitar **3,2 miliar basa**.
+- ***Exome Sequence (WES)***: hanya wilayah **pengkode**, yaitu **ekson**. Contoh penggunaan: pemeriksaan ekson untuk penyakit langka.
+- ***Single Nucleotide Polymorphisms (SNPs)* dan varian**: polimorfisme nukleotida tunggal atau varian struktural. Contoh: rsID di dbSNP.
 - **Anotasi genomik:** fitur yang diberi label pada genom, seperti awal/akhir gen, promoter, dan intron.
 
 ## Basis Data DNA Genomik
