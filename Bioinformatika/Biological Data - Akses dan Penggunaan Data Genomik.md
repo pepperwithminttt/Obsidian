@@ -13,9 +13,16 @@ Untuk mulai belajar bioinformatika klinis, tidak perlu menguasai setiap basis da
 - ***Single Nucleotide Polymorphisms (SNPs)* dan varian**: polimorfisme nukleotida tunggal atau varian struktural. Contoh: rsID di dbSNP.
 - **Anotasi genomik:** fitur yang diberi label pada genom, seperti awal/akhir gen, promoter, dan intron.
 
+
+> [!NOTE] Keterangan💡
+> - **Polimorfisme nukleotida tunggal (SNP)** adalah perbedaan pada satu “huruf” DNA di posisi tertentu antarindividu. DNA tersusun dari huruf A, C, G, dan T. Misalnya, pada satu posisi sebagian orang memiliki **C**, sementara yang lain memiliki **T**. Istilah _polimorfisme_ biasanya dipakai untuk variasi yang cukup umum di populasi.
+> - **Varian** adalah istilah umum untuk perbedaan urutan DNA. Perubahannya bisa satu huruf, beberapa huruf, atau bagian DNA yang lebih besar. Jadi, SNP adalah salah satu jenis varian.
+> - **rsID** adalah nomor pengenal untuk suatu lokasi atau varian genetik dalam basis data dbSNP. Contohnya, `rs9939609`.
+> - **dbSNP** adalah basis data publik NCBI yang mengumpulkan informasi tentang variasi kecil pada DNA, termasuk SNP, beserta nomor rsID-nya.
+
 ## Basis Data DNA Genomik
 
-Basis data DNA genomik menyimpan dan mengatur data pada tingkat DNA, dari penanda genetik kecil hingga fragmen genom besar. Data ini membantu mempelajari struktur gen, lokasi kromosom, dan variasi genetik antarorganisme.
+Basis data DNA genomik **menyimpan dan mengatur data** pada tingkat DNA, dari penanda genetik kecil hingga fragmen genom besar. Data ini membantu mempelajari struktur gen, lokasi kromosom, dan variasi genetik antarorganisme.
 
 | Jenis | Makna dan isi | Kegunaan/lokasi |
 |---|---|---|
