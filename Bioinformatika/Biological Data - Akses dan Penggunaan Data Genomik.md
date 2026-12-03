@@ -53,27 +53,27 @@ Contoh perbedaan populasi:
 
 ## BGSi Indonesia
 
-**Biomedical & Genome Science Initiative (BGSi)** adalah program genomik nasional Indonesia yang diluncurkan Kementerian Kesehatan pada **14 Agustus 2022**. Program ini melakukan whole genome sequencing pada genom manusia dan patogen.
+**Biomedical & Genome Science Initiative (BGSi)** adalah program genomik nasional Indonesia yang diluncurkan Kementerian Kesehatan pada **14 Agustus 2022**. Program ini melakukan *whole genome sequencing* pada genom manusia dan patogen.
 
 Fokusnya meliputi kanker, penyakit infeksi, penyakit otak dan neurodegeneratif, gangguan metabolik, kelainan genetik, serta penuaan. Program ini memiliki hub di rumah sakit rujukan nasional, seperti RSCM, RS Sardjito, dan RS Kanker Dharmais, serta membangun referensi untuk pengobatan presisi Indonesia.
 
 # Memilih Basis Data dan Mengakses Data
 
-| Kebutuhan | Sumber yang sesuai |
-|---|---|
-| Genom umum dan gen | **NCBI GenBank** — ncbi.nlm.nih.gov/nuccore |
-| Genom beranotasi | **Ensembl** — ensembl.org |
-| Visualisasi genom | **UCSC Genome Browser** — genome.ucsc.edu |
-| Variasi genetik manusia | **1000 Genomes Project** — internationalgenome.org |
-| Genom virus | **GISAID** — gisaid.org |
-| Varian klinis | **ClinVar** |
-| Farmakogenomik dan pedoman terapi | **PharmGKB**, **CPIC** |
-| Literatur | **PubMed** |
-| Uji klinis | **ClinicalTrials.gov** |
-| Penyakit genetik | **OMIM**, **GeneCards**, **DisGeNET** |
-| Mikrobioma dan genom patogen | **NCBI**, **KEGG**, **GISAID** |
-| Varian dan SNP | **dbSNP**, **gnomAD**, **HGMD** |
-| Protein | **UniProt**, **Protein Data Bank (PDB)** |
+| Kebutuhan                         | Sumber yang sesuai                                                                                                                                                                                                                                      |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Genom umum dan gen                | **NCBI GenBank** — ncbi.nlm.nih.gov/nuccore                                                                                                                                                                                                             |
+| Genom beranotasi                  | **Ensembl** — ensembl.org                                                                                                                                                                                                                               |
+| Visualisasi genom                 | **[UCSC]{**UCSC** adalah singkatan dari **University of California, Santa Cruz**. **UCSC Genome Browser** adalah situs untuk melihat peta genom secara visual—misalnya lokasi gen, ekson, dan varian pada kromosom.} Genome Browser** — genome.ucsc.edu |
+| Variasi genetik manusia           | **1000 Genomes Project** — internationalgenome.org                                                                                                                                                                                                      |
+| Genom virus                       | **GISAID** — gisaid.org                                                                                                                                                                                                                                 |
+| Varian klinis                     | **ClinVar**                                                                                                                                                                                                                                             |
+| Farmakogenomik dan pedoman terapi | **PharmGKB**, **CPIC**                                                                                                                                                                                                                                  |
+| Literatur                         | **PubMed**                                                                                                                                                                                                                                              |
+| Uji klinis                        | **ClinicalTrials.gov**                                                                                                                                                                                                                                  |
+| Penyakit genetik                  | **OMIM**, **GeneCards**, **DisGeNET**                                                                                                                                                                                                                   |
+| Mikrobioma dan genom patogen      | **NCBI**, **KEGG**, **GISAID**                                                                                                                                                                                                                          |
+| Varian dan SNP                    | **dbSNP**, **gnomAD**, **HGMD**                                                                                                                                                                                                                         |
+| Protein                           | **UniProt**, **Protein Data Bank (PDB)**                                                                                                                                                                                                                |
 
 Pencarian data dapat dimulai dengan **nama gen** (misalnya BRCA1), **nomor accession** (misalnya NM_007294), atau **nama organisme** (misalnya *Homo sapiens*). Pilih format sesuai kebutuhan. Data dapat diunduh dan proses pencarian/unduh dapat diotomatisasi dengan **NCBI EDirect**, **Biopython (Python)**, atau **Bioconductor (R)**.
 
