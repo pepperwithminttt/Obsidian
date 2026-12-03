@@ -79,11 +79,11 @@ Pencarian data dapat dimulai dengan **nama gen** (misalnya BRCA1), **nomor acces
 
 ## Web-Based dan Command-Line Tools
 
-| Web-based tools (“point-and-click”) | Command-line tools |
-|---|---|
-| Diakses lewat browser, tidak perlu coding atau Linux | Memerlukan Linux/Unix atau Terminal Mac |
-| Cocok untuk pemula dan dataset kecil; akses mudah, visualisasi cepat | Lebih fleksibel, reproduktif, dan scalable; penting untuk dataset besar seperti NGS dan multi-omics |
-| Contoh: NCBI, Ensembl, UCSC Genome Browser, EBI | Mendukung scripting dan otomatisasi dengan Python, R, Bash. Contoh: BLAST+, GATK, Bioconductor, Bowtie |
+| **Web-based tools (“point-and-click”)**                                  | **Command-line tools**                                                                                  |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------- |
+| Diakses lewat browser, tidak perlu coding atau Linux                     | Memerlukan Linux/Unix atau Terminal Mac                                                                 |
+| Cocok untuk pemula dan **dataset kecil**; akses mudah, visualisasi cepat | Lebih fleksibel, reproduktif, dan scalable; penting untuk **dataset besar** seperti NGS dan multi-omics |
+| Contoh: NCBI, Ensembl, UCSC Genome Browser, EBI                          | Mendukung scripting dan otomatisasi dengan Python, R, Bash. Contoh: BLAST+, GATK, Bioconductor, Bowtie  |
 
 # Format Berkas Genomik
 
