@@ -48,8 +48,8 @@ Frekuensi alel dapat berbeda antar populasi. Basis data referensi masih didomina
 
 Contoh perbedaan populasi:
 
-- Sekitar **13%** populasi Asia Timur memiliki alel **HLA-B*15:02**, yang berkaitan dengan risiko **SJS/TEN** akibat carbamazepine; alel ini jarang pada orang Eropa.
-- Alel metabolizer buruk **CYP2C19** umum di Asia Tenggara, tetapi jarang di Eropa.
+- Sekitar **13%** orang Asia Timur memiliki  alel **CYP2C19 *poor metabolizers***, sedangkan pada orang Eropa hanya sekitar **2%**.
+- **HLA-B 15:02** umum di Asia Tenggara dan berkaitan dengan risiko **SJS/TEN akibat carbamazepine**; alel ini jarang pada orang Eropa.
 
 ## BGSi Indonesia
 
